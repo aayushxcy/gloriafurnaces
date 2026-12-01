@@ -21,7 +21,7 @@ export const stats = [
   { v: `${years}+`, l: "Years of experience" },
   { v: "500+", l: "Projects completed" },
   { v: "150+", l: "Skilled workforce" },
-  { v: "Pan-India", l: "Mobilisation" },
+  { v: "13", l: "States covered" },
 ];
 export const services = [
   {

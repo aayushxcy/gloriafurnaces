@@ -7,7 +7,7 @@ import { nav, site } from "@/lib/data";
 export default function Header() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="sticky top-0 z-40 bg-white shadow-sm">
+    <header className="top-0 z-40 bg-white shadow-sm">
       <div className="hidden bg-[#071A3A] text-sm text-white sm:block">
         <div className="wrap flex justify-between py-2">
           <span>Raipur, Chhattisgarh | Serving Pan-India</span>

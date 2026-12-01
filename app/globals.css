@@ -2,12 +2,26 @@
 @tailwind components;
 @tailwind utilities;
 @layer base {
-  body { @apply font-body text-lg text-ink antialiased; }
-  h1, h2, h3 { @apply font-head font-bold leading-tight text-navy; }
+  body {
+    @apply font-body text-lg text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-head font-bold leading-tight text-navy;
+  }
 }
 @layer components {
-  .wrap { @apply mx-auto max-w-6xl px-5; }
-  .sec { @apply py-14; }
-  .btn { @apply inline-block bg-flame px-6 py-3 font-semibold text-white hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy; }
-  .btn-o { @apply inline-block border-2 border-white px-6 py-[10px] font-semibold text-white hover:bg-white hover:text-navy; }
+  .wrap {
+    @apply mx-auto max-w-6xl;
+  }
+  .sec {
+    @apply py-14;
+  }
+  .btn {
+    @apply inline-block bg-flame px-6 py-3 font-semibold text-white hover:bg-orange-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy;
+  }
+  .btn-o {
+    @apply inline-block border-2 border-white px-6 py-[10px] font-semibold text-white hover:bg-white hover:text-navy;
+  }
 }

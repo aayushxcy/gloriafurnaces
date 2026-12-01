@@ -1,13 +1,24 @@
 import Link from "next/link";
 import { Cta, Placeholder } from "@/components/ui";
 import { clients, services, site, stats, why, years } from "@/lib/data";
+import Image from "next/image";
+import heroImg from "@/public/hero-bg.png";
 
 export default function Home() {
   return (
     <>
-      <section className="border-b-4 h-screen border-flame bg-[#071A3A] text-white">
+      <section className="h-screen relative bg-[#071A3A] text-white">
+        <div className="absolute inset-0 z-0 opacity-20">
+          <Image
+            src={heroImg}
+            alt=""
+            fill
+            priority
+            className="object-cover object-center"
+          />
+        </div>
         <div className="wrap grid items-center gap-10 py-20 md:grid-cols-6">
-          <div className="md:col-span-4">
+          <div className="md:col-span-4 z-20 md:space-y-7">
             <p className="uppercase text-sm font-bold text-[#ffa361] tracking-widest mb-5">
               Refractory & furnace maintenance contractors
             </p>
@@ -19,7 +30,7 @@ export default function Home() {
               Refractory civil work and shutdown maintenance, done by our own
               skilled crews at your plant.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="pt-4 flex flex-wrap gap-4">
               <Link href="/contact" className="btn">
                 Request a Quote
               </Link>
@@ -29,13 +40,16 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
-      <section className="bg-mist">
-        <div className="wrap grid grid-cols-2 md:grid-cols-4">
+        <div className="wrap grid grid-cols-2 md:grid-cols-4 absolute left-1/2 -translate-x-1/2 w-full -bottom-16 shadow-xl">
           {stats.map((s) => (
-            <div key={s.l} className="border-l-4 border-flame px-5 py-6">
-              <p className="font-head text-4xl font-bold text-navy">{s.v}</p>
-              <p>{s.l}</p>
+            <div
+              key={s.l}
+              className="relative space-y-2 border-t-4 border-flame px-5 py-6 bg-white after:absolute after:right-0 after:top-0 after:bottom-0 after:w-px after:bg-zinc-300"
+            >
+              <p className="font-head text-6xl font-bold text-navy">{s.v}</p>
+              <p className="text-[#52608B] text-sm uppercase font-bold tracking-widest">
+                {s.l}
+              </p>
             </div>
           ))}
         </div>
