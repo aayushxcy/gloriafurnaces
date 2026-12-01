@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 
 export function Banner({ title, sub }: { title: string; sub?: string }) {
@@ -11,16 +12,41 @@ export function Banner({ title, sub }: { title: string; sub?: string }) {
   );
 }
 
-export function Placeholder({ label, className = "" }: { label: string; className?: string }) {
-  return <div role="img" aria-label={label} className={`flex items-center justify-center bg-slate-200 text-sm text-slate-500 ${className}`}>{label}</div>;
+export function Placeholder({
+  label,
+  className = "",
+  src,
+}: {
+  label: string;
+  className?: string;
+  src: string;
+}) {
+  return (
+    <div className={`relative overflow-hidden ${className}`}>
+      <Image
+        src={src}
+        alt={label}
+        fill
+        className="object-cover"
+        sizes="(max-width: 768px) 100vw, 50vw"
+      />
+    </div>
+  );
 }
 
 export function Cta() {
   return (
     <section className="bg-flame">
       <div className="wrap flex flex-col items-start justify-between gap-4 py-10 md:flex-row md:items-center">
-        <h2 className="text-3xl text-white">Planning a relining or shutdown? Tell us your requirement.</h2>
-        <Link href="/contact" className="bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-dark">Request a Quote</Link>
+        <h2 className="text-3xl text-white">
+          Planning a relining or shutdown? Tell us your requirement.
+        </h2>
+        <Link
+          href="/contact"
+          className="bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-dark"
+        >
+          Request a Quote
+        </Link>
       </div>
     </section>
   );

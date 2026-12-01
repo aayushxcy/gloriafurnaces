@@ -27,7 +27,7 @@ export const services = [
   {
     slug: "refractory-civil-work",
     title: "Refractory Civil Work",
-    text: "Lining and construction work for furnaces using high-density insulation, refractory bricks and castables, done to the client's drawings and specifications.",
+    text: "Lining and construction for furnaces using high-density insulation, refractory bricks and castables, built to the client's drawings and specifications.",
     points: [
       "Insulation lining",
       "Refractory brick laying",
@@ -35,6 +35,7 @@ export const services = [
       "Furnace and kiln relining",
       "Repair of worn lining",
     ],
+    image: "/refractory_civil_work.png",
   },
   {
     slug: "maintenance-shutdown",
@@ -47,6 +48,7 @@ export const services = [
       "Quick crew mobilisation",
       "Handover with job report",
     ],
+    image: "/refractory_shutdown_job.png",
   },
 ];
 export const why = [

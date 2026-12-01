@@ -3,6 +3,8 @@ import { Cta, Placeholder } from "@/components/ui";
 import { clients, services, site, stats, why, years } from "@/lib/data";
 import Image from "next/image";
 import heroImg from "@/public/hero-bg.png";
+import refractoryWork from "@/public/refractory_civil_work.png";
+import { Check } from "lucide-react";
 
 export default function Home() {
   return (
@@ -54,20 +56,42 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="sec wrap">
-        <h2 className="text-4xl">Our services</h2>
-        <div className="mt-8 grid gap-8 md:grid-cols-2">
+      <section className="sec wrap mt-28 min-h-screen">
+        <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
+          01 — Services
+        </p>
+        <h2 className="text-5xl">Two disciplines, one accountable crew</h2>
+        <div className="mt-11 grid gap-10 md:grid-cols-2">
           {services.map((s) => (
             <div key={s.slug} className="border border-slate-300">
-              <Placeholder label="Site photo" className="h-48" />
-              <div className="p-6">
-                <h3 className="text-2xl">{s.title}</h3>
-                <p className="mt-2">{s.text}</p>
+              <div className="relative h-60 w-full">
+                <Image
+                  src={s.image}
+                  alt={s.title}
+                  fill
+                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, 50vw"
+                />
+              </div>
+              <div className="py-7 px-9 space-y-2">
+                <h3 className="text-3xl">{s.title}</h3>
+                <p className="mt-2 w-[95%]">{s.text}</p>
+                <div>
+                  {s.points.map((p) => (
+                    <p className="flex items-center gap-3">
+                      <Check
+                        className="size-4 text-[#E8650F]"
+                        strokeWidth={3}
+                      />
+                      {p}
+                    </p>
+                  ))}
+                </div>
                 <Link
                   href="/services"
-                  className="mt-3 inline-block font-semibold text-flame"
+                  className="pt-3 inline-block font-semibold text-flame underline"
                 >
-                  Read more
+                  View capabilities →
                 </Link>
               </div>
             </div>
