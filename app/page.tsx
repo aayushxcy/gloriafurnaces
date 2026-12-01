@@ -5,51 +5,102 @@ import { clients, services, site, stats, why, years } from "@/lib/data";
 export default function Home() {
   return (
     <>
-      <section className="border-b-4 border-flame bg-navy text-white">
-        <div className="wrap grid items-center gap-10 py-16 md:grid-cols-5">
-          <div className="md:col-span-3">
-            <h1 className="text-4xl text-white md:text-6xl">Building, maintaining and relining furnaces across India since {site.since}</h1>
-            <p className="mt-4 max-w-xl text-slate-200">Refractory civil work and shutdown maintenance, done by our own skilled crews at your plant.</p>
-            <div className="mt-8 flex flex-wrap gap-4"><Link href="/contact" className="btn">Request a Quote</Link><Link href="/services" className="btn-o">Our Services</Link></div>
+      <section className="border-b-4 h-screen border-flame bg-[#071A3A] text-white">
+        <div className="wrap grid items-center gap-10 py-20 md:grid-cols-6">
+          <div className="md:col-span-4">
+            <p className="uppercase text-sm font-bold text-[#ffa361] tracking-widest mb-5">
+              Refractory & furnace maintenance contractors
+            </p>
+            <h1 className="text-4xl text-white md:text-7xl">
+              Building, maintaining and relining furnaces across India since{" "}
+              {site.since}
+            </h1>
+            <p className="mt-4 max-w-xl text-slate-200">
+              Refractory civil work and shutdown maintenance, done by our own
+              skilled crews at your plant.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <Link href="/contact" className="btn">
+                Request a Quote
+              </Link>
+              <Link href="/services" className="btn-o">
+                Our Services
+              </Link>
+            </div>
           </div>
-          <dl className="border border-white/30 bg-navy-dark p-6 md:col-span-2">
-            {[["Established", `${site.since} (${years} years)`], ["Based in", "Raipur, Chhattisgarh"], ["Coverage", "Pan-India"], ["Proprietor", site.owner]].map(([k, v]) => (
-              <div key={k} className="flex justify-between gap-4 border-b border-white/20 py-3 last:border-0"><dt className="text-slate-300">{k}</dt><dd className="text-right font-semibold">{v}</dd></div>
-            ))}
-          </dl>
         </div>
       </section>
-      <section className="bg-mist"><div className="wrap grid grid-cols-2 md:grid-cols-4">
-        {stats.map((s) => (<div key={s.l} className="border-l-4 border-flame px-5 py-6"><p className="font-head text-4xl font-bold text-navy">{s.v}</p><p>{s.l}</p></div>))}
-      </div></section>
+      <section className="bg-mist">
+        <div className="wrap grid grid-cols-2 md:grid-cols-4">
+          {stats.map((s) => (
+            <div key={s.l} className="border-l-4 border-flame px-5 py-6">
+              <p className="font-head text-4xl font-bold text-navy">{s.v}</p>
+              <p>{s.l}</p>
+            </div>
+          ))}
+        </div>
+      </section>
       <section className="sec wrap">
         <h2 className="text-4xl">Our services</h2>
         <div className="mt-8 grid gap-8 md:grid-cols-2">
           {services.map((s) => (
             <div key={s.slug} className="border border-slate-300">
               <Placeholder label="Site photo" className="h-48" />
-              <div className="p-6"><h3 className="text-2xl">{s.title}</h3><p className="mt-2">{s.text}</p><Link href="/services" className="mt-3 inline-block font-semibold text-flame">Read more</Link></div>
+              <div className="p-6">
+                <h3 className="text-2xl">{s.title}</h3>
+                <p className="mt-2">{s.text}</p>
+                <Link
+                  href="/services"
+                  className="mt-3 inline-block font-semibold text-flame"
+                >
+                  Read more
+                </Link>
+              </div>
             </div>
           ))}
         </div>
       </section>
-      <section className="sec bg-mist"><div className="wrap">
-        <h2 className="text-4xl">Why Gloria Furnaces</h2>
-        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-          {why.map((w) => (<div key={w.t} className="border-t-4 border-flame bg-white p-5"><h3 className="text-xl">{w.t}</h3><p className="mt-1 text-base">{w.d}</p></div>))}
+      <section className="sec bg-mist">
+        <div className="wrap">
+          <h2 className="text-4xl">Why Gloria Furnaces</h2>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+            {why.map((w) => (
+              <div key={w.t} className="border-t-4 border-flame bg-white p-5">
+                <h3 className="text-xl">{w.t}</h3>
+                <p className="mt-1 text-base">{w.d}</p>
+              </div>
+            ))}
+          </div>
         </div>
-      </div></section>
+      </section>
       <section className="sec wrap">
         <h2 className="text-4xl">Trusted by leading companies</h2>
         <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
-          {clients.slice(0, 8).map((c) => (<p key={c} className="border border-slate-300 p-4 text-center font-semibold text-navy">{c}</p>))}
+          {clients.slice(0, 8).map((c) => (
+            <p
+              key={c}
+              className="border border-slate-300 p-4 text-center font-semibold text-navy"
+            >
+              {c}
+            </p>
+          ))}
         </div>
-        <Link href="/clients" className="mt-5 inline-block font-semibold text-flame">View all clients</Link>
+        <Link
+          href="/clients"
+          className="mt-5 inline-block font-semibold text-flame"
+        >
+          View all clients
+        </Link>
       </section>
-      <section className="sec bg-mist"><div className="wrap">
-        <h2 className="text-4xl">Our work, before and after</h2>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2"><Placeholder label="Before" className="h-56" /><Placeholder label="After" className="h-56" /></div>
-      </div></section>
+      <section className="sec bg-mist">
+        <div className="wrap">
+          <h2 className="text-4xl">Our work, before and after</h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+            <Placeholder label="Before" className="h-56" />
+            <Placeholder label="After" className="h-56" />
+          </div>
+        </div>
+      </section>
       <Cta />
     </>
   );
