@@ -5,6 +5,7 @@ import Image from "next/image";
 import heroImg from "@/public/hero-bg.png";
 import refractoryWork from "@/public/refractory_civil_work.png";
 import { Check } from "lucide-react";
+import WhyGloria from "@/components/WhyGloria";
 
 export default function Home() {
   return (
@@ -98,10 +99,15 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="sec bg-mist">
+      {/* <section className="sec bg-[#071A3A]">
         <div className="wrap">
-          <h2 className="text-4xl">Why Gloria Furnaces</h2>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
+          <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
+            02 — Why Gloria Furnaces
+          </p>
+          <h2 className="text-5xl text-white">
+            What plant managers get on every job
+          </h2>
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {why.map((w) => (
               <div key={w.t} className="border-t-4 border-flame bg-white p-5">
                 <h3 className="text-xl">{w.t}</h3>
@@ -110,7 +116,8 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
+      <WhyGloria />
       <section className="sec wrap">
         <h2 className="text-4xl">Trusted by leading companies</h2>
         <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
