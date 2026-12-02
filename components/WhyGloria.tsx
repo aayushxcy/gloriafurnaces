@@ -7,141 +7,102 @@ import {
   ArrowUpRight,
   MoveRight,
 } from "lucide-react";
-
-import type { LucideIcon } from "lucide-react";
-
-type Benefit = {
-  title: string;
-  description: string;
-  note?: string;
-  icon: LucideIcon;
-};
-
-const benefits: Benefit[] = [
-  {
-    title: "Checked at every stage",
-    description:
-      "Correct materials, correct method, with inspection before each lining stage is closed.",
-    note: "Quality checks at every stage",
-    icon: ShieldCheck,
-  },
-  {
-    title: "Our own skilled crews",
-    description:
-      "Masons, fitters and welders working under experienced site supervisors.",
-    note: "Experienced in-house teams",
-    icon: HardHat,
-  },
-  {
-    title: "Pan-India mobilisation",
-    description:
-      "Crews and equipment dispatched to industrial plants across India.",
-    note: "Nationwide project support",
-    icon: Truck,
-  },
-  {
-    title: "Inside the shutdown window",
-    description:
-      "Jobs planned backwards from your restart date and completed within the agreed window.",
-    note: "Planned around your schedule",
-    icon: Timer,
-  },
-  {
-    title: "Safety on every job",
-    description:
-      "Site safety rules, PPE and permit procedures followed from mobilisation to handover.",
-    note: "Safety-focused execution",
-    icon: ClipboardCheck,
-  },
-];
+import { benefits } from "@/lib/data";
+import Image from "next/image";
+import cardBg from "@/public/card-bg.png";
 
 export default function WhyGloria() {
   return (
     <section
       id="why-gloria"
-      className="relative overflow-hidden bg-[#071A3A] px-5 py-20 sm:px-8 lg:px-12 lg:py-15"
+      className="relative overflow-hidden bg-[#071A3A] px-5 py-20 sm:px-8 lg:px-25 lg:py-15"
     >
-      <div className="relative z-10 mx-auto max-w-6xl">
-        {/* Section heading */}
-        <div className="mx-auto mb-12 max-w-4xl text-center lg:mb-16"></div>
+      <div className="wrap">
+        <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
+          02 — Why Gloria Furnaces
+        </p>
+        <h2 className="text-5xl text-white">
+          What plant managers get on every job
+        </h2>
+        <div className="relative z-10 mx-auto max-w-6xl">
+          {/* Section heading */}
+          <div className="mx-auto mb-12 max-w-4xl text-center lg:mb-16"></div>
 
-        {/* Benefits grid */}
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {benefits.map((benefit, index) => {
-            const Icon = benefit.icon;
+          {/* Benefits grid */}
+          <div className="grid grid-cols-1 gap-5 items-start sm:grid-cols-2 lg:grid-cols-3">
+            {benefits.map((benefit, index) => {
+              const Icon = benefit.icon;
 
-            return (
-              <article
-                key={benefit.title}
-                className="group relative flex flex-col rounded-2xl border border-slate-200/80 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl hover:shadow-slate-900/5 sm:p-8"
-              >
-                {/* Icon */}
-                <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-[#E96828] transition-colors duration-300 group-hover:bg-[#E96828] group-hover:text-white">
-                  <Icon size={20} strokeWidth={1.8} aria-hidden="true" />
-                </div>
+              return (
+                <article
+                  key={benefit.title}
+                  className={`group overflow-hidden relative flex flex-col rounded-2xl border border-slate-200/80 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-xl hover:shadow-slate-900/5 sm:px-6 sm:py-7 ${benefit.button ? `bg-[#E8650F] border-none` : ""}`}
+                >
+                  {benefit.button && (
+                    <div>
+                      <Image
+                        src={cardBg}
+                        alt=""
+                        fill
+                        className="object-cover"
+                      />
+                    </div>
+                  )}
+                  {/* Icon */}
+                  {!benefit.button && (
+                    <div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-orange-50 text-[#E96828] transition-colors duration-300 group-hover:bg-[#E96828] group-hover:text-white">
+                      <Icon size={20} strokeWidth={1.8} aria-hidden="true" />
+                    </div>
+                  )}
 
-                {/* Content */}
-                <h3 className="text-xl font-bold tracking-tight text-[#102F5C] sm:text-2xl">
-                  {benefit.title}
-                </h3>
+                  {/* Content */}
+                  <h3
+                    className={`text-xl z-10 font-bold tracking-tight text-[#102F5C] ${benefit.button ? "sm:text-3xl" : "sm:text-2xl"}`}
+                  >
+                    {benefit.title}
+                  </h3>
 
-                <p className="mt-1 text-[15px] leading-normal text-slate-600">
-                  {benefit.description}
-                </p>
+                  <p
+                    className={`mt-1 z-10 text-[15px] leading-normal ${benefit.button ? "text-white w-[60%]" : "text-slate-600"}`}
+                  >
+                    {benefit.description}
+                  </p>
 
-                {/* Supporting note */}
-                {benefit.note && (
-                  <div className="mt-auto flex items-center gap-3 pt-4">
-                    <span className="h-5 w-1 rounded-full bg-[#F47735]" />
-                    <span className="text-sm font-medium text-slate-500">
-                      {benefit.note}
+                  {/* Supporting note */}
+                  {benefit.note && (
+                    <div className="mt-1 flex items-center gap-3 pt-4">
+                      <span className="h-5 w-1 rounded-full bg-[#F47735]" />
+                      <span className="text-sm font-medium text-slate-500">
+                        {benefit.note}
+                      </span>
+                    </div>
+                  )}
+
+                  {/* Decorative index */}
+                  {!benefit.button && (
+                    <span className="absolute right-7 top-7 text-sm font-semibold text-[#102F5C] transition-colors">
+                      0{index + 1}
                     </span>
-                  </div>
-                )}
-
-                {/* Decorative index */}
-                <span className="absolute right-7 top-7 text-sm font-semibold text-slate-200 transition-colors group-hover:text-orange-200">
-                  0{index + 1}
-                </span>
-              </article>
-            );
-          })}
-
-          {/* CTA Card */}
-          <div className="group relative flex min-h-[280px] flex-col justify-between overflow-hidden rounded-2xl bg-[#E96828] p-7 text-white shadow-sm transition-all duration-300 hover:shadow-xl hover:shadow-orange-900/15 sm:p-8">
-            {/* Decorative background */}
-            <div className="pointer-events-none absolute -right-12 -top-16 h-64 w-64 rounded-full border-[35px] border-white/10" />
-            <div className="pointer-events-none absolute -bottom-24 -right-10 h-64 w-64 rounded-full border-[35px] border-white/10" />
-
-            <div className="relative z-10">
-              <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-xl border border-white/30 bg-white/10">
-                <ArrowUpRight size={26} />
-              </div>
-
-              <h3 className="max-w-xs text-2xl font-bold leading-tight sm:text-3xl">
-                Planning a shutdown?
-              </h3>
-
-              <p className="mt-4 max-w-sm text-[15px] leading-7 text-white/90">
-                Tell us about your furnace requirements. Our team will help you
-                plan the next steps.
-              </p>
-            </div>
-
-            <a
-              href="#contact"
-              className="relative z-10 mt-8 inline-flex w-fit items-center gap-3 rounded-lg bg-white px-5 py-3.5 text-sm font-bold text-[#102F5C] transition-all duration-300 hover:bg-[#102F5C] hover:text-white"
-            >
-              Request a Quote
-              <MoveRight size={18} />
-            </a>
+                  )}
+                  {benefit.button && (
+                    <a
+                      href="#contact"
+                      className="relative z-10 mt-10 inline-flex w-fit items-center gap-3 rounded-lg bg-white px-5 py-3.5 text-sm font-bold text-[#102F5C] transition-all duration-300 hover:bg-[#102F5C] hover:text-white"
+                    >
+                      Request a Quote
+                      <MoveRight size={18} />
+                    </a>
+                  )}
+                </article>
+              );
+            })}
           </div>
         </div>
       </div>
 
       {/* Subtle background decoration */}
-      <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full border border-blue-100/70" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full border border-blue-100/70" />
+      {/* <div className="pointer-events-none absolute -left-40 top-20 h-96 w-96 rounded-full border border-blue-100/70" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full border border-blue-100/70" /> */}
     </section>
   );
 }

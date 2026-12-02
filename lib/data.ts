@@ -1,3 +1,13 @@
+import {
+  ShieldCheck,
+  HardHat,
+  Truck,
+  Timer,
+  ClipboardCheck,
+  ArrowUpRight,
+  MoveRight,
+} from "lucide-react";
+
 export const site = {
   name: "Gloria Furnaces",
   owner: "Ashok Kumar M Chauhan",
@@ -124,4 +134,59 @@ export const furnaces = [
   "Ladle / tundish",
   "Blast furnace / stoves",
   "Other",
+];
+export const benefits = [
+  {
+    title: "Checked at every stage",
+    description:
+      "Correct materials, correct method, with inspection before each lining stage is closed.",
+    note: "Quality checks at every stage",
+    icon: ShieldCheck,
+    button: false,
+    buttonTitle: "",
+  },
+  {
+    title: "Our own skilled crews",
+    description:
+      "Masons, fitters and welders working under experienced site supervisors.",
+    note: "Experienced in-house teams",
+    icon: HardHat,
+    button: false,
+    buttonTitle: "",
+  },
+  {
+    title: "Pan-India mobilisation",
+    description:
+      "Crews and equipment dispatched to industrial plants across India.",
+    note: "Nationwide project support",
+    icon: Truck,
+    button: false,
+    buttonTitle: "",
+  },
+  {
+    title: "Inside the shutdown window",
+    description:
+      "Jobs planned backwards from your restart date and completed within the agreed window.",
+    note: "Planned around your schedule",
+    icon: Timer,
+    button: false,
+    buttonTitle: "",
+  },
+  {
+    title: "Safety on every job",
+    description:
+      "Site safety rules, PPE and permit procedures followed from mobilisation to handover.",
+    note: "Safety-focused execution",
+    icon: ClipboardCheck,
+    button: false,
+    buttonTitle: "",
+  },
+  {
+    title: "Planning a shutdown?",
+    description: "Share your furnace needs and we'll plan the next steps.",
+    note: "",
+    icon: MoveRight,
+    button: true,
+    buttonTitle: "Request a Quote",
+  },
 ];
