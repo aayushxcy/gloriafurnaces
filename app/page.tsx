@@ -141,8 +141,8 @@ export default function Home() {
         <div className="wrap">
           <h2 className="text-4xl">Our work, before and after</h2>
           <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            <Placeholder label="Before" className="h-56" />
-            <Placeholder label="After" className="h-56" />
+            {/* <Placeholder label="Before" className="h-56" />
+            <Placeholder label="After" className="h-56" /> */}
           </div>
         </div>
       </section>
