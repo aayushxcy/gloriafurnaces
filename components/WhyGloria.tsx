@@ -63,7 +63,7 @@ export default function WhyGloria() {
                   </h3>
 
                   <p
-                    className={`mt-1 z-10 text-[15px] leading-normal ${benefit.button ? "text-white w-[60%]" : "text-slate-600"}`}
+                    className={`mt-2 z-10 text-[15px] leading-normal ${benefit.button ? "text-white w-[60%]" : "text-slate-600"}`}
                   >
                     {benefit.description}
                   </p>

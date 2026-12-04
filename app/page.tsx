@@ -1,11 +1,20 @@
 import Link from "next/link";
 import { Cta, Placeholder } from "@/components/ui";
-import { clients, services, site, stats, why, years } from "@/lib/data";
+import {
+  clients,
+  services,
+  site,
+  stats,
+  klients,
+  why,
+  years,
+} from "@/lib/data";
 import Image from "next/image";
 import heroImg from "@/public/hero-bg.png";
 import refractoryWork from "@/public/refractory_civil_work.png";
 import { Check } from "lucide-react";
 import WhyGloria from "@/components/WhyGloria";
+import ClientLogoMarquee from "@/components/Marquee";
 
 export default function Home() {
   return (
@@ -99,43 +108,15 @@ export default function Home() {
           ))}
         </div>
       </section>
-      {/* <section className="sec bg-[#071A3A]">
-        <div className="wrap">
-          <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
-            02 — Why Gloria Furnaces
-          </p>
-          <h2 className="text-5xl text-white">
-            What plant managers get on every job
-          </h2>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {why.map((w) => (
-              <div key={w.t} className="border-t-4 border-flame bg-white p-5">
-                <h3 className="text-xl">{w.t}</h3>
-                <p className="mt-1 text-base">{w.d}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section> */}
       <WhyGloria />
       <section className="sec wrap">
-        <h2 className="text-4xl">Trusted by leading companies</h2>
-        <div className="mt-8 grid grid-cols-2 gap-3 md:grid-cols-4">
-          {clients.slice(0, 8).map((c) => (
-            <p
-              key={c}
-              className="border border-slate-300 p-4 text-center font-semibold text-navy"
-            >
-              {c}
-            </p>
-          ))}
+        <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
+          03 — Clients
+        </p>
+        <h2 className="text-5xl">Plants we have served</h2>
+        <div className="mb-20 mt-24">
+          <ClientLogoMarquee clients={klients} direction="left" duration={35} />
         </div>
-        <Link
-          href="/clients"
-          className="mt-5 inline-block font-semibold text-flame"
-        >
-          View all clients
-        </Link>
       </section>
       <section className="sec bg-mist">
         <div className="wrap">

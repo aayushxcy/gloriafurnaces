@@ -190,3 +190,55 @@ export const benefits = [
     buttonTitle: "Request a Quote",
   },
 ];
+export const klients = [
+  {
+    name: "Cumi",
+    logo: "/cumi.jpg",
+  },
+  {
+    name: "Wesman",
+    logo: "/wesman.jpg",
+  },
+  {
+    name: "Encon",
+    logo: "/encon.jpg",
+  },
+  {
+    name: "IFGL",
+    logo: "/ifgl.png",
+  },
+  {
+    name: "Unifrax",
+    logo: "/unifrax.png",
+  },
+  {
+    name: "Morgan",
+    logo: "/morgan.png",
+  },
+  {
+    name: "Calderys",
+    logo: "/calderys.png",
+  },
+  {
+    name: "JSL",
+    logo: "/jsl.png",
+  },
+  {
+    name: "JSPL",
+    logo: "/jspl.webp",
+  },
+  {
+    name: "JSW",
+    logo: "/jsw.webp",
+  },
+];
+export interface Client {
+  name: string;
+  logo: string;
+}
+export interface ClientLogoMarqueeProps {
+  clients: Client[];
+  direction?: "left" | "right";
+  duration?: number;
+  className?: string;
+}
