@@ -1,20 +1,12 @@
 import Link from "next/link";
-import { Cta, Placeholder } from "@/components/ui";
-import {
-  clients,
-  services,
-  site,
-  stats,
-  klients,
-  why,
-  years,
-} from "@/lib/data";
+import { Cta } from "@/components/ui";
+import { services, site, stats, klients } from "@/lib/data";
 import Image from "next/image";
 import heroImg from "@/public/hero-bg.png";
-import refractoryWork from "@/public/refractory_civil_work.png";
 import { Check } from "lucide-react";
 import WhyGloria from "@/components/WhyGloria";
 import ClientLogoMarquee from "@/components/Marquee";
+import { ProjectsCarousel } from "@/components/ProjectCarousel";
 
 export default function Home() {
   return (
@@ -120,11 +112,11 @@ export default function Home() {
       </section>
       <section className="sec bg-mist">
         <div className="wrap">
-          <h2 className="text-4xl">Our work, before and after</h2>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2">
-            {/* <Placeholder label="Before" className="h-56" />
-            <Placeholder label="After" className="h-56" /> */}
-          </div>
+          <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
+            04 — Projects
+          </p>
+          <h2 className="text-5xl mb-14">Projects That Define Our Expertise</h2>
+          <ProjectsCarousel />
         </div>
       </section>
       <Cta />

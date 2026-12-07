@@ -94,11 +94,104 @@ export const clients = [
   "Wasman Engineering",
   "Carborundum Universal",
 ];
-export const projects = Array.from({ length: 6 }, (_, i) => ({
-  client: "Client name",
-  place: "City, State",
-  work: i % 2 ? "Maintenance & Shutdown" : "Refractory Civil Work",
-}));
+export const projects: Project[] = [
+  {
+    id: 1,
+    status: "Project Completed",
+    category: "FURNACE CONSTRUCTION",
+    title: "Industrial Furnace Construction",
+    description:
+      "Complete furnace construction and installation support for industrial plant operations.",
+    client: " Topworth Steels and Power Pvt. Ltd.",
+    location: "Rasmada, Durg, Chattisgarh.",
+    year: 2026,
+    scopeOfWork:
+      "Furnace construction, installation and on-site execution support.",
+    image: "/completedProject1.png",
+    slug: "industrial-furnace-construction",
+    actionBtn: false,
+  },
+  {
+    id: 2,
+    status: "Project Completed",
+    category: "REFRACTORY CIVIL WORK",
+    title: "Furnace Refractory Relining",
+    description:
+      "Refractory lining and restoration work to support furnace performance and operational reliability.",
+    client: "UNIFRAX INDIA PVT. LTD.",
+    location: "MGI Crucibles Pvt Ltd, Mehsana, Gujarat.",
+    year: 2026,
+    scopeOfWork:
+      "Removal of existing lining, surface preparation and refractory installation.",
+    image: "/completedProject2.png",
+    slug: "industrial-furnace-construction",
+    actionBtn: false,
+  },
+  {
+    id: 3,
+    status: "Project Completed",
+    category: "FURNACE MAINTENANCE",
+    title: "Industrial Furnace Maintenance",
+    description:
+      "Comprehensive furnace maintenance and repair support to maintain reliable plant operations.",
+    client: "KERAMISCHER OFFENBAU INDIA",
+    location: "CUMI, Kerala.",
+    year: 2025,
+    scopeOfWork:
+      "Furnace inspection, maintenance, repair and on-site technical support.",
+    image: "/completedProject3.png",
+    slug: "industrial-furnace-construction",
+    actionBtn: false,
+  },
+  {
+    id: 4,
+    status: "Project Completed",
+    category: "SHUTDOWN & OVERHAULING",
+    title: "Industrial Furnace Shutdown Support",
+    description:
+      "Planned shutdown execution involving coordinated maintenance and refractory work.",
+    client: "JINDAL METALS & ALLOYS LTD.",
+    location: "Jhajjar, Haryana",
+    year: 2026,
+    scopeOfWork:
+      "Shutdown maintenance, refractory repairs and workforce coordination.",
+    image: "/completedProject4.png",
+    slug: "industrial-furnace-construction",
+    actionBtn: false,
+  },
+  {
+    id: 5,
+    status: "Project Completed",
+    category: "INDUSTRIAL MANPOWER",
+    title: "Skilled Manpower Deployment",
+    description:
+      "Deployment of skilled industrial workforce to support ongoing plant operations and project execution.",
+    client: "KROSS LIMITED, Jharkhand.",
+    location: "Kross Ltd. Jamshedpur.",
+    year: 2026,
+    scopeOfWork:
+      "Skilled manpower supply, workforce coordination and on-site supervision.",
+    image: "/project1.png",
+    slug: "industrial-furnace-construction",
+    actionBtn: false,
+  },
+  {
+    id: 5,
+    status: "Project Completed",
+    category: "INDUSTRIAL MANPOWER",
+    title: "Skilled Manpower Deployment",
+    description:
+      "Deployment of skilled industrial workforce to support ongoing plant operations and project execution.",
+    client: "KROSS LIMITED, Jharkhand.",
+    location: "Kross Ltd. Jamshedpur.",
+    year: 2026,
+    scopeOfWork:
+      "Skilled manpower supply, workforce coordination and on-site supervision.",
+    image: "/project1.png",
+    slug: "industrial-furnace-construction",
+    actionBtn: true,
+  },
+];
 export const safety = [
   {
     t: "Personal protective equipment",
@@ -241,4 +334,18 @@ export interface ClientLogoMarqueeProps {
   direction?: "left" | "right";
   duration?: number;
   className?: string;
+}
+export interface Project {
+  id: number;
+  status: string;
+  category: string;
+  title: string;
+  description: string;
+  client: string;
+  location: string;
+  year: number | string;
+  scopeOfWork: string;
+  image: string;
+  slug?: string;
+  actionBtn: boolean;
 }
