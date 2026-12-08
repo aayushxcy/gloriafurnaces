@@ -38,15 +38,23 @@ export function Cta() {
   return (
     <section className="bg-flame">
       <div className="wrap flex flex-col items-start justify-between gap-4 py-10 md:flex-row md:items-center">
-        <h2 className="text-3xl text-white">
-          Planning a relining or shutdown? Tell us your requirement.
+        <h2 className="text-4xl leading-relaxed text-white">
+          Planning a relining or shutdown? <br /> Tell us your requirement.
         </h2>
-        <Link
-          href="/contact"
-          className="bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-dark"
-        >
-          Request a Quote
-        </Link>
+        <div className="space-x-5">
+          <Link
+            href="/contact"
+            className="bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-dark rounded-lg"
+          >
+            Request a Quote
+          </Link>
+          <Link
+            href="/contact"
+            className="bg-white px-6 py-3 font-semibold text-navy hover:bg-zinc-200 rounded-lg"
+          >
+            Talk to Our Team
+          </Link>
+        </div>
       </div>
     </section>
   );

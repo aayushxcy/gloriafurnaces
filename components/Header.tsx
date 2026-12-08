@@ -40,7 +40,7 @@ export default function Header() {
               {n.label}
             </Link>
           ))}
-          <Link href="/contact" className="btn !py-2.5 text-base">
+          <Link href="/contact" className="btn !py-2.5 text-base rounded-lg">
             Request a Quote
           </Link>
         </nav>

@@ -34,11 +34,11 @@ export default function Home() {
               Refractory civil work and shutdown maintenance, done by our own
               skilled crews at your plant.
             </p>
-            <div className="pt-4 flex flex-wrap gap-4">
-              <Link href="/contact" className="btn">
+            <div className="flex flex-wrap gap-4">
+              <Link href="/contact" className="btn rounded-lg">
                 Request a Quote
               </Link>
-              <Link href="/services" className="btn-o">
+              <Link href="/services" className="btn-o rounded-lg">
                 Our Services
               </Link>
             </div>
