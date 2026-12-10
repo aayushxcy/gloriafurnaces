@@ -2,7 +2,17 @@ import type { Metadata } from "next";
 import { Banner, Cta, Placeholder } from "@/components/ui";
 import { services } from "@/lib/data";
 import Link from "next/link";
-import { ArrowUpRight, Check } from "lucide-react";
+import {
+  ArrowUpRight,
+  BrickWall,
+  Check,
+  ChevronRight,
+  CirclePlus,
+  Container,
+  Factory,
+  Layers,
+  Zap,
+} from "lucide-react";
 import Image from "next/image";
 import furnanceConstruction from "@/public/furnance-construction.png";
 import { title } from "process";
@@ -19,6 +29,50 @@ const whyChooseUs = [
   "Safety-Focused Operations",
   "Pan-India Service",
   "Timely Project Delivery",
+];
+const processes = [
+  {
+    title: "Consultation",
+    subHead: "Understand your project needs.",
+  },
+  {
+    title: "Planning",
+    subHead: "Plan with technical expertise.",
+  },
+  {
+    title: "Execution",
+    subHead: "Deliver with precision and safety.",
+  },
+  {
+    title: "Handover",
+    subHead: "Ensure quality and long-term rellability.",
+  },
+];
+const servings = [
+  {
+    icon: <Factory />,
+    title: "Steel Industry",
+  },
+  {
+    icon: <Container />,
+    title: "Cement Industry",
+  },
+  {
+    icon: <Zap />,
+    title: "Power Plants",
+  },
+  {
+    icon: <Layers />,
+    title: "Ceramics",
+  },
+  {
+    icon: <BrickWall />,
+    title: "Refractory Industries",
+  },
+  {
+    icon: <CirclePlus />,
+    title: "And More",
+  },
 ];
 
 export default function Services() {
@@ -70,6 +124,44 @@ export default function Services() {
           ))}
         </div>
       </section>
+      <section className="sec bg-[#EEF2F8]">
+        <div className="wrap grid md:gap-2 md:grid-cols-3">
+          <div className="space-y-4 col-span-1 border-flame border-r-[2px]">
+            <div className="space-y-1">
+              <p className="text-flame uppercase text-base font-semibold">
+                OUR PROCESS
+              </p>
+              <h2 className="text-3xl">A Structured Approach</h2>
+              <div className="space-y-1 md:w-[90%] pt-1 text-zinc-600">
+                <p>
+                  From understanding your requirements to successful execution,
+                  we follow a streamlined process.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="col-span-2 grid grid-cols-4 gap-2 items-center pl-8">
+            {processes.map((process, index) => (
+              <div className="px-2 flex border-flame" key={index}>
+                <div className="space-y-2">
+                  <div className="w-7 h-7 flex items-center justify-center text-base rounded-full bg-flame text-white">
+                    {index + 1}
+                  </div>
+                  <div>
+                    <h1 className="text-lg tracking-wide">{process.title}</h1>
+                    <p className="text-base leading-tight">{process.subHead}</p>
+                  </div>
+                </div>
+                {index !== 3 && (
+                  <div className="flex items-center">
+                    <ChevronRight className="size-5 text-navy-dark" />
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="sec wrap grid md:gap-32 md:grid-cols-2">
         <div className="space-y-4">
           <div className="space-y-1">
@@ -105,7 +197,10 @@ export default function Services() {
           />
         </div>
       </section>
-      <Cta />
+      <Cta
+        label="Need a Reliable Furnace Solution?"
+        subhead="Get in touch with our team for your next project."
+      />
     </>
   );
 }

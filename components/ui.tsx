@@ -40,13 +40,22 @@ export function Placeholder({
   );
 }
 
-export function Cta({ label }: { label: string }) {
+export function Cta({
+  label,
+  subhead = "",
+}: {
+  label: string;
+  subhead: string;
+}) {
   return (
     <section className="bg-flame">
       <div className="wrap flex flex-col items-start justify-between gap-4 py-10 md:flex-row md:items-center">
-        <h2 className="text-4xl md:max-w-md leading-relaxed text-white">
-          {label}
-        </h2>
+        <div>
+          <h2 className="text-4xl md:max-w-md leading-relaxed text-white">
+            {label}
+          </h2>
+          <p className="text-white">{subhead}</p>
+        </div>
         <div className="space-x-5">
           <Link
             href="/contact"
