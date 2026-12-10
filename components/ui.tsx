@@ -1,12 +1,21 @@
 import Image from "next/image";
 import Link from "next/link";
 
-export function Banner({ title, sub }: { title: string; sub?: string }) {
+export function Banner({
+  title,
+  sub,
+  route,
+}: {
+  title: string;
+  sub?: string;
+  route: string;
+}) {
   return (
     <section className="border-b-4 border-flame bg-navy">
-      <div className="wrap py-12">
-        <h1 className="text-4xl text-white md:text-5xl">{title}</h1>
-        {sub && <p className="mt-2 max-w-2xl text-slate-200">{sub}</p>}
+      <div className="wrap py-12 space-y-3">
+        <p className="text-flame uppercase text-base font-medium">{route}</p>
+        <h1 className="text-4xl text-white md:text-5xl md:max-w-lg">{title}</h1>
+        {sub && <p className="mt-2 max-w-2xl text-zinc-300">{sub}</p>}
       </div>
     </section>
   );
@@ -22,14 +31,11 @@ export function Placeholder({
   src: string;
 }) {
   return (
-    <div className={`relative overflow-hidden ${className}`}>
-      <Image
-        src={src}
-        alt={label}
-        fill
-        className="object-cover"
-        sizes="(max-width: 768px) 100vw, 50vw"
-      />
+    <div>
+      <div className={`relative overflow-hidden ${className}`}>
+        <Image src={src} alt={label} fill className="object-cover" />
+      </div>
+      <p className="text-sm font-medium text-navy mt-1 text-end">{label}</p>
     </div>
   );
 }
