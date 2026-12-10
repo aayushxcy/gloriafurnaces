@@ -119,7 +119,10 @@ export default function Home() {
           <ProjectsCarousel />
         </div>
       </section>
-      <Cta />
+      <Cta
+        label="Planning a relining or shutdown? Tell us your
+          requirement."
+      />
     </>
   );
 }

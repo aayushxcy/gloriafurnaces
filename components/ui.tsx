@@ -33,19 +33,19 @@ export function Placeholder({
   return (
     <div>
       <div className={`relative overflow-hidden ${className}`}>
-        <Image src={src} alt={label} fill className="object-cover" />
+        <Image src={src} alt={label} fill className="object-cover bg-navy" />
       </div>
       <p className="text-sm font-medium text-navy mt-1 text-end">{label}</p>
     </div>
   );
 }
 
-export function Cta() {
+export function Cta({ label }: { label: string }) {
   return (
     <section className="bg-flame">
       <div className="wrap flex flex-col items-start justify-between gap-4 py-10 md:flex-row md:items-center">
-        <h2 className="text-4xl leading-relaxed text-white">
-          Planning a relining or shutdown? <br /> Tell us your requirement.
+        <h2 className="text-4xl md:max-w-md leading-relaxed text-white">
+          {label}
         </h2>
         <div className="space-x-5">
           <Link

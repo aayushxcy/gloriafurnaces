@@ -35,30 +35,21 @@ export const stats = [
 ];
 export const services = [
   {
-    slug: "refractory-civil-work",
-    title: "Refractory Civil Work",
-    text: "Lining and construction for furnaces using high-density insulation, refractory bricks and castables, built to the client's drawings and specifications.",
-    points: [
-      "Insulation lining",
-      "Refractory brick laying",
-      "Castable casting and gunning",
-      "Furnace and kiln relining",
-      "Repair of worn lining",
-    ],
-    image: "/refractory_civil_work.png",
+    title: "Furnace Construction",
+    subHead:
+      "End-to-end construction of furnaces with precision and durability.",
+    image: "/furnance-construction.png",
   },
   {
-    slug: "maintenance-shutdown",
-    title: "Maintenance & Shutdown Jobs",
-    text: "Planned shutdown and maintenance work carried out on time, with crews mobilised quickly to your plant anywhere in India.",
-    points: [
-      "Planned shutdown execution",
-      "Hot and cold repairs",
-      "Lining inspection and patching",
-      "Quick crew mobilisation",
-      "Handover with job report",
-    ],
-    image: "/refractory_shutdown_job.png",
+    title: "Furnace Relining",
+    subHead:
+      "Expert relining services to restore performance and extend fumace life.",
+    image: "/furnace-religning.png",
+  },
+  {
+    title: "Maintenance & Shutdown Support",
+    subHead: "Timely maintenance and shutdown support to minimize downtime.",
+    image: "/furnance-maintainance.png",
   },
 ];
 export const why = [

@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
 import { Banner, Cta, Placeholder } from "@/components/ui";
-import { site, years } from "@/lib/data";
 import { Asterisk, Check } from "lucide-react";
-import { title } from "process";
 
 export const metadata: Metadata = { title: "About Us" };
 const values = [
@@ -170,7 +168,7 @@ export default function About() {
           </div>
         </div>
       </section>
-      <Cta />
+      <Cta label="Let's Build Your Next Furnace Project Together" />
     </>
   );
 }
