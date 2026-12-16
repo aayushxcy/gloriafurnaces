@@ -89,40 +89,40 @@ export const projects: Project[] = [
   {
     id: 1,
     status: "Project Completed",
-    category: "FURNACE CONSTRUCTION",
-    title: "Industrial Furnace Construction",
+    category: "Furnace Construction",
+    title: "Furnace Construction",
     description:
       "Complete furnace construction and installation support for industrial plant operations.",
     client: " Topworth Steels and Power Pvt. Ltd.",
-    location: "Rasmada, Durg, Chattisgarh.",
+    location: "Durg, Chattisgarh.",
     year: 2026,
     scopeOfWork:
       "Furnace construction, installation and on-site execution support.",
     image: "/completedProject1.png",
     slug: "industrial-furnace-construction",
-    actionBtn: false,
+    industry: "Steel Plant",
   },
   {
     id: 2,
     status: "Project Completed",
-    category: "REFRACTORY CIVIL WORK",
-    title: "Furnace Refractory Relining",
+    category: "Furnace Religning",
+    title: "Furnace Relining",
     description:
       "Refractory lining and restoration work to support furnace performance and operational reliability.",
     client: "UNIFRAX INDIA PVT. LTD.",
-    location: "MGI Crucibles Pvt Ltd, Mehsana, Gujarat.",
+    location: "Mehsana, Gujarat.",
     year: 2026,
     scopeOfWork:
       "Removal of existing lining, surface preparation and refractory installation.",
     image: "/completedProject2.png",
     slug: "industrial-furnace-construction",
-    actionBtn: false,
+    industry: "Refractory",
   },
   {
     id: 3,
     status: "Project Completed",
-    category: "FURNACE MAINTENANCE",
-    title: "Industrial Furnace Maintenance",
+    category: "Maintenance & Shutdown",
+    title: "Furnace Maintenance",
     description:
       "Comprehensive furnace maintenance and repair support to maintain reliable plant operations.",
     client: "KERAMISCHER OFFENBAU INDIA",
@@ -132,13 +132,13 @@ export const projects: Project[] = [
       "Furnace inspection, maintenance, repair and on-site technical support.",
     image: "/completedProject3.png",
     slug: "industrial-furnace-construction",
-    actionBtn: false,
+    industry: "Ceramic Plant",
   },
   {
     id: 4,
     status: "Project Completed",
-    category: "SHUTDOWN & OVERHAULING",
-    title: "Industrial Furnace Shutdown Support",
+    category: "Maintenance & Shutdown",
+    title: "Furnace Shutdown Support",
     description:
       "Planned shutdown execution involving coordinated maintenance and refractory work.",
     client: "JINDAL METALS & ALLOYS LTD.",
@@ -148,12 +148,12 @@ export const projects: Project[] = [
       "Shutdown maintenance, refractory repairs and workforce coordination.",
     image: "/completedProject4.png",
     slug: "industrial-furnace-construction",
-    actionBtn: false,
+    industry: "Metal Plant",
   },
   {
     id: 5,
     status: "Project Completed",
-    category: "INDUSTRIAL MANPOWER",
+    category: "Maintenance & Shutdown",
     title: "Skilled Manpower Deployment",
     description:
       "Deployment of skilled industrial workforce to support ongoing plant operations and project execution.",
@@ -164,25 +164,302 @@ export const projects: Project[] = [
       "Skilled manpower supply, workforce coordination and on-site supervision.",
     image: "/project1.png",
     slug: "industrial-furnace-construction",
-    actionBtn: false,
+    industry: "",
   },
   {
-    id: 5,
+    id: 6,
     status: "Project Completed",
-    category: "INDUSTRIAL MANPOWER",
-    title: "Skilled Manpower Deployment",
+    category: "Furnace Construction",
+    title: "Heating Furnace Installation",
     description:
-      "Deployment of skilled industrial workforce to support ongoing plant operations and project execution.",
-    client: "KROSS LIMITED, Jharkhand.",
-    location: "Kross Ltd. Jamshedpur.",
-    year: 2026,
+      "Construction and installation support for an industrial heating furnace at a manufacturing facility. The project involved skilled workforce deployment, refractory installation and coordinated on-site execution. Special attention was given to workmanship, installation quality and project timelines.",
+    client: "Industrial Manufacturing Client",
+    location: "Raipur, Chhattisgarh",
+    year: 2025,
     scopeOfWork:
-      "Skilled manpower supply, workforce coordination and on-site supervision.",
-    image: "/project1.png",
-    slug: "industrial-furnace-construction",
-    actionBtn: true,
+      "Furnace construction, refractory installation, manpower deployment and installation support.",
+    image: "/project6.jpg",
+    slug: "industrial-heating-furnace-installation",
+    industry: "Steel Plant",
+  },
+  {
+    id: 7,
+    status: "Project Completed",
+    category: "Furnace Religning",
+    title: "Kiln Refractory Relining",
+    description:
+      "Refractory relining work for an industrial kiln operating under demanding thermal conditions. The assignment included removal of deteriorated lining, surface preparation and installation of replacement refractory materials. The work focused on restoring lining integrity and supporting reliable plant operations.",
+    client: "Industrial Cement Manufacturing Client",
+    location: "Korba, Chhattisgarh",
+    year: 2025,
+    scopeOfWork:
+      "Old refractory removal, surface preparation, refractory installation and finishing.",
+    image: "/project7.webp",
+    slug: "industrial-kiln-refractory-relining",
+    industry: "Cement Factory",
+  },
+  {
+    id: 8,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Furnace Maintenance",
+    description:
+      "Industrial furnace maintenance support to assist ongoing production operations. The project involved inspection assistance, refractory condition assessment and repair-related activities. Experienced personnel were deployed to support maintenance requirements and equipment reliability.",
+    client: "Industrial Power Generation Client",
+    location: "Angul, Odisha",
+    year: 2024,
+    scopeOfWork:
+      "Furnace inspection, maintenance assistance, refractory repairs and technical support.",
+    image: "/project8.webp",
+    slug: "comprehensive-furnace-maintenance",
+    industry: "Power Plant",
+  },
+  {
+    id: 9,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Planned Furnace Overhauling",
+    description:
+      "Shutdown and overhauling support during a scheduled industrial maintenance period. The work involved coordinated manpower deployment, refractory repair activities and execution of assigned maintenance tasks. The team focused on efficient work coordination and adherence to site safety requirements.",
+    client: "Industrial Steel Manufacturing Client",
+    location: "Nagpur, Maharashtra",
+    year: 2024,
+    scopeOfWork:
+      "Furnace shutdown, overhauling, refractory repairs and workforce supervision.",
+    image: "/project9.jpg",
+    slug: "planned-industrial-furnace-overhauling",
+    industry: "Steel Plant",
+  },
+  {
+    id: 10,
+    status: "Project Completed",
+    category: "Furnace Construction",
+    title: "Refractory Foundation Work",
+    description:
+      "Refractory civil work supporting industrial furnace infrastructure and installation requirements. The scope included site preparation, civil execution and coordination of refractory-related construction activities. Workmanship and coordination with site teams remained key priorities throughout execution.",
+    client: "Industrial Engineering Client",
+    location: "Daman, Gujarat",
+    year: 2024,
+    scopeOfWork:
+      "Refractory civil construction, foundation preparation and site execution support.",
+    image: "/project10.png",
+    slug: "industrial-refractory-foundation-work",
+    industry: "Ceramic Plant",
+  },
+  {
+    id: 11,
+    status: "Project Completed",
+    category: "Furnace Religning",
+    title: "High-Temperature Furnace Relining",
+    description:
+      "Refractory relining support for a high-temperature industrial furnace. The project involved removal of existing refractory material, preparation of furnace surfaces and installation of replacement lining. Skilled manpower and coordinated execution supported the completion of the assigned work.",
+    client: "Industrial Metals Client",
+    location: "Vijayawada, Andhra Pradesh",
+    year: 2024,
+    scopeOfWork:
+      "Refractory dismantling, surface preparation, lining installation and finishing.",
+    image: "/project11.webp",
+    slug: "high-temperature-furnace-relining",
+    industry: "Metals",
+  },
+  {
+    id: 12,
+    status: "Project Completed",
+    category: "Furnace Construction",
+    title: "Industrial Furnace Construction & Commissioning Support",
+    description:
+      "Furnace construction support for an industrial manufacturing facility. The project required skilled workforce deployment, refractory work and coordinated construction activities. The team supported on-site execution to meet the facility's technical and operational requirements.",
+    client: "Industrial Manufacturing Client",
+    location: "Chennai, Tamil Nadu",
+    year: 2023,
+    scopeOfWork:
+      "Furnace construction, refractory installation and commissioning assistance.",
+    image: "/project12.png",
+    slug: "industrial-furnace-construction-commissioning",
+    industry: "Ceramic",
+  },
+  {
+    id: 13,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Continuous Furnace Maintenance Support",
+    description:
+      "Maintenance support for industrial furnace operations with a focus on equipment upkeep and operational reliability. The assignment involved skilled manpower deployment, routine maintenance assistance and refractory-related repair work. Activities were coordinated with the plant maintenance team.",
+    client: "Industrial Steel Plant Client",
+    location: "Jamshedpur, Jharkhand",
+    year: 2023,
+    scopeOfWork:
+      "Routine furnace maintenance, refractory inspection, repair and manpower support.",
+    image: "/project13.png",
+    slug: "continuous-furnace-maintenance-support",
+    industry: "Steel",
+  },
+  {
+    id: 14,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Industrial Furnace Shutdown & Repair",
+    description:
+      "Execution support for scheduled furnace shutdown and repair activities at an industrial facility. The scope included coordinated workforce deployment, refractory maintenance and assigned repair operations. The team worked to support efficient shutdown execution and timely maintenance completion.",
+    client: "Industrial Cement Plant Client",
+    location: "Bilaspur, Chhattisgarh",
+    year: 2023,
+    scopeOfWork:
+      "Shutdown execution, refractory repair, furnace maintenance and supervision.",
+    image: "/project14.png",
+    slug: "industrial-furnace-shutdown-repair",
+    industry: "Cement",
+  },
+  {
+    id: 15,
+    status: "Project Completed",
+    category: "Furnace Construction",
+    title: "Refractory Installation & Civil Execution",
+    description:
+      "Refractory-related civil execution work for an industrial production facility. The project involved preparation of work areas, civil support activities and coordination of refractory installation requirements. The focus remained on quality execution and organized workforce management.",
+    client: "Industrial Refractory Client",
+    location: "Pune, Maharashtra",
+    year: 2023,
+    scopeOfWork:
+      "Civil preparation, refractory installation support and on-site execution.",
+    image: "/project11.webp",
+    slug: "refractory-installation-civil-execution",
+    industry: "Refractory",
+  },
+  {
+    id: 16,
+    status: "Project Completed",
+    category: "Furnace Religning",
+    title: "Industrial Furnace Lining Restoration",
+    description:
+      "Refractory lining restoration work to support the thermal performance and operational reliability of an industrial furnace. The project involved dismantling existing lining, preparing surfaces and installing refractory materials. Execution was supported by experienced industrial manpower.",
+    client: "Industrial Ceramic Client",
+    location: "Morbi, Gujarat",
+    year: 2022,
+    scopeOfWork:
+      "Refractory dismantling, lining restoration, installation and finishing.",
+    image: "/project12.png",
+    slug: "industrial-furnace-lining-restoration",
+    industry: "Ceramic",
+  },
+  {
+    id: 17,
+    status: "Project Completed",
+    category: "Furnace Construction",
+    title: "Industrial Furnace Building & Installation",
+    description:
+      "Construction and installation assistance for industrial furnace infrastructure. The work involved skilled manpower deployment, refractory construction and coordination of on-site activities. The project supported the client's furnace development and manufacturing requirements.",
+    client: "Industrial Engineering Client",
+    location: "Rourkela, Odisha",
+    year: 2022,
+    scopeOfWork:
+      "Furnace building, refractory construction, installation and site supervision.",
+    image: "/project13.png",
+    slug: "industrial-furnace-building-installation",
+    industry: "Steel",
+  },
+  {
+    id: 18,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Industrial Kiln Maintenance Services",
+    description:
+      "Maintenance support for industrial kiln operations within a manufacturing facility. The assignment included routine inspection assistance, refractory upkeep and repair-related activities. Skilled personnel supported the plant's maintenance requirements through coordinated site execution.",
+    client: "Industrial Manufacturing Client",
+    location: "Hyderabad, Telangana",
+    year: 2022,
+    scopeOfWork:
+      "Kiln inspection, refractory maintenance, repair assistance and manpower deployment.",
+    image: "/project7.webp",
+    slug: "industrial-kiln-maintenance-services",
+    industry: "Ceramic",
+  },
+  {
+    id: 19,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Furnace Shutdown & Refractory Restoration",
+    description:
+      "Specialized shutdown support involving furnace maintenance and refractory restoration activities. The work included coordinated manpower deployment, removal and repair of damaged refractory sections, and support for restoration activities. The assignment focused on organized execution and industrial safety.",
+    client: "Industrial Power Plant Client",
+    location: "Chandrapur, Maharashtra",
+    year: 2022,
+    scopeOfWork:
+      "Shutdown maintenance, refractory restoration, repair and site coordination.",
+    image: "/project7.webp",
+    slug: "furnace-shutdown-refractory-restoration",
+    industry: "Power",
+  },
+  {
+    id: 20,
+    status: "Project Completed",
+    category: "Furnace Construction",
+    title: "Industrial Furnace Civil & Refractory Work",
+    description:
+      "Civil and refractory execution support for industrial furnace infrastructure. The project involved site preparation, construction assistance and refractory-related installation activities. Work was coordinated to meet the facility's construction and operational requirements.",
+    client: "Industrial Cement Manufacturing Client",
+    location: "Nalgonda, Telangana",
+    year: 2021,
+    scopeOfWork:
+      "Civil construction support, refractory work, site preparation and execution.",
+    image: "/project8.webp",
+    slug: "industrial-furnace-civil-refractory-work",
+    industry: "Cement",
+  },
+  {
+    id: 21,
+    status: "Project Completed",
+    category: "Furnace Religning",
+    title: "Industrial Furnace Refractory Replacement",
+    description:
+      "Refractory replacement work for an industrial furnace requiring restoration of its internal lining. The scope included removal of worn refractory material, preparation of installation surfaces and placement of replacement lining. The project emphasized skilled workmanship and coordinated execution.",
+    client: "Industrial Metals Manufacturing Client",
+    location: "Bhilai, Chhattisgarh",
+    year: 2021,
+    scopeOfWork:
+      "Old lining removal, surface preparation, refractory replacement and finishing.",
+    image: "/project7.webp",
+    slug: "industrial-furnace-refractory-replacement",
+    industry: "Steel & Metals",
+  },
+  {
+    id: 22,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Industrial Furnace Repair & Maintenance",
+    description:
+      "Furnace repair and maintenance assistance for an industrial manufacturing operation. The assignment involved technical support, inspection assistance and refractory-related repair activities. The workforce coordinated with plant personnel to support maintenance schedules and equipment upkeep.",
+    client: "Industrial Refractory Manufacturing Client",
+    location: "Ahmedabad, Gujarat",
+    year: 2021,
+    scopeOfWork:
+      "Furnace repair, maintenance assistance, refractory inspection and manpower support.",
+    image: "/project8.webp",
+    slug: "industrial-furnace-repair-maintenance",
+    industry: "Refractory",
+  },
+  {
+    id: 23,
+    status: "Project Completed",
+    category: "Maintenance & Shutdown",
+    title: "Industrial Furnace Overhauling & Maintenance",
+    description:
+      "Industrial furnace overhauling support involving coordinated maintenance and refractory repair activities. The project required deployment of experienced manpower to execute assigned shutdown-related tasks. Emphasis was placed on work coordination, safety practices and quality execution.",
+    client: "Industrial Manufacturing Client",
+    location: "Visakhapatnam, Andhra Pradesh",
+    year: 2021,
+    scopeOfWork:
+      "Furnace overhauling, shutdown maintenance, refractory repair and workforce supervision.",
+    image: "/project7.webp",
+    slug: "industrial-furnace-overhauling-maintenance",
+    industry: "Steel",
   },
 ];
+export const projectCTA = {
+  id: "project-cta",
+  image: "/project1.png",
+  slug: "/contact",
+};
 export const safety = [
   {
     t: "Personal protective equipment",
@@ -338,5 +615,5 @@ export interface Project {
   scopeOfWork: string;
   image: string;
   slug?: string;
-  actionBtn: boolean;
+  industry: string;
 }

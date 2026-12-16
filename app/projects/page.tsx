@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Banner, Cta, Placeholder } from "@/components/ui";
-import { projects } from "@/lib/data";
+import ShowProjects from "./ShowProjects";
 
 export const metadata: Metadata = { title: "Projects" };
 
@@ -8,27 +8,59 @@ export default function Projects() {
   return (
     <>
       <Banner
-        title="Our projects"
-        sub="Selected jobs, shown before and after. Sample entries until real photos are added."
+        route="Projects"
+        title="Our Projects"
+        sub="A showcase of our work across India - from furnace construction and relining to maintenance and shutdown support."
       />
-      <section className="sec wrap grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {projects.map((p, i) => (
-          <article key={i} className="border border-slate-300">
-            <div className="grid grid-cols-2">
-              {/* <Placeholder label="Before" className="h-40" />
-              <Placeholder label="After" className="h-40 bg-slate-300" /> */}
-            </div>
-            <div className="p-5">
-              <h3 className="text-xl">{p.client}</h3>
-              <p className="text-base">{p.place}</p>
-              <p className="mt-1 text-base font-semibold text-flame">
-                {p.work}
+      <ShowProjects />
+      <section className="bg-[#0A2342]">
+        <div className="relative wrap isolate w-full overflow-hidden py-12">
+          {/* Industrial image */}
+          <div
+            className="absolute inset-y-0 right-0 w-[45%] bg-cover bg-center"
+            style={{
+              backgroundImage: "url('/projectsPage.png')",
+              clipPath: "polygon(20% 0, 100% 0, 100% 100%, 0 100%)",
+            }}
+          />
+
+          {/* Orange diagonal separator */}
+          <div
+            className="absolute inset-y-0 right-0 w-[45%] bg-[#F47721]"
+            style={{
+              clipPath: "polygon(20% 0, 21.2% 0, 1.2% 100%, 0 100%)",
+            }}
+          />
+
+          {/* Content */}
+          <div className="relative z-10 flex h-full items-center">
+            <div className="max-w-[480px] space-y-2">
+              <p className="text-[11px] uppercase tracking-wide text-[#F47721] md:text-base font-medium">
+                Our Track Record
               </p>
+
+              <h2 className="text-xl font-bold leading-[1.12] text-white md:text-[26px] lg:text-4xl">
+                500+ Projects Completed
+                <br />
+                Across India
+              </h2>
+
+              <p className="mt-2 max-w-[390px] text-[11px] leading-[1.5] text-white/90 md:text-base">
+                From small-scale jobs to large industrial contracts, our work
+                speaks for our commitment to quality and reliability.
+              </p>
+
+              <div className="pt-3">
+                <div className="h-[3px] w-16 bg-[#F47721]" />
+              </div>
             </div>
-          </article>
-        ))}
+          </div>
+        </div>
       </section>
-      <Cta />
+      <Cta
+        label="Planning a furnace project?"
+        subhead="Get in touch with us for tailored solutions and expert support."
+      />
     </>
   );
 }

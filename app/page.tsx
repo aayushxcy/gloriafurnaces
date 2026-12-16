@@ -3,7 +3,7 @@ import { Cta } from "@/components/ui";
 import { services, site, stats, klients } from "@/lib/data";
 import Image from "next/image";
 import heroImg from "@/public/hero-bg.png";
-import { Check } from "lucide-react";
+import { ArrowUpRight, Check } from "lucide-react";
 import WhyGloria from "@/components/WhyGloria";
 import ClientLogoMarquee from "@/components/Marquee";
 import { ProjectsCarousel } from "@/components/ProjectCarousel";
@@ -58,42 +58,34 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="sec wrap mt-28 min-h-screen">
+      <section className="sec wrap mt-28 pb-20">
         <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
           01 — Services
         </p>
-        <h2 className="text-5xl">Two disciplines, one accountable crew</h2>
-        <div className="mt-11 grid gap-10 md:grid-cols-2">
-          {services.map((s) => (
-            <div key={s.slug} className="border border-slate-300">
-              <div className="relative h-60 w-full">
+        <h2 className="text-5xl mb-10">
+          Three disciplines, one accountable crew
+        </h2>
+        <div className="grid md:grid-cols-3 md:grid-rows-1 h-60 gap-10 justify-between items-center">
+          {services.map((service) => (
+            <div className="flex h-full items-end px-4 py-3 relative overflow-hidden rounded-lg">
+              <div>
                 <Image
-                  src={s.image}
-                  alt={s.title}
+                  src={service.image}
+                  alt=""
                   fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 50vw"
+                  className="object-cover -z-10"
                 />
               </div>
-              <div className="py-7 px-9 space-y-2">
-                <h3 className="text-3xl">{s.title}</h3>
-                <p className="mt-2 w-[95%]">{s.text}</p>
-                <div>
-                  {s.points.map((p) => (
-                    <p className="flex items-center gap-3">
-                      <Check
-                        className="size-4 text-[#E8650F]"
-                        strokeWidth={3}
-                      />
-                      {p}
-                    </p>
-                  ))}
+              <div className="h-32 bottom-0 left-0 z-0 w-full absolute bg-gradient-to-t from-[#071F46] via-[#071F46]/80 to-transparent"></div>
+              <div className="flex items-center text-white text-sm z-20">
+                <div className="space-y-1">
+                  <h1 className="text-lg text-white">{service.title}</h1>
+                  <p className="max-w-[85%]">{service.subHead}</p>
                 </div>
-                <Link
-                  href="/services"
-                  className="pt-3 inline-block font-semibold text-flame underline"
-                >
-                  View capabilities →
+                <Link href="" className="">
+                  <div className="w-8 h-8 bg-navy group border-[2px] border-white rounded-full flex items-center justify-center">
+                    <ArrowUpRight className="size-4.5 z-20 group-hover:rotate-45 transition-all ease-in-out" />
+                  </div>
                 </Link>
               </div>
             </div>
@@ -122,6 +114,7 @@ export default function Home() {
       <Cta
         label="Planning a relining or shutdown? Tell us your
           requirement."
+        subhead=""
       />
     </>
   );
