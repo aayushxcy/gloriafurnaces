@@ -6,6 +6,10 @@ import {
   ClipboardCheck,
   ArrowUpRight,
   MoveRight,
+  Metronome,
+  TriangleExclamationPoint,
+  UserRoundGroup,
+  Siren,
 } from "lucide-react";
 
 export const site = {
@@ -25,13 +29,13 @@ export const nav = [
   { href: "/projects", label: "Projects" },
   { href: "/clients", label: "Clients" },
   { href: "/safety", label: "Safety" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact/enquiry", label: "Contact" },
 ];
 export const stats = [
-  { v: `${years}+`, l: "Years of experience" },
-  { v: "500+", l: "Projects completed" },
-  { v: "150+", l: "Skilled workforce" },
-  { v: "13", l: "States covered" },
+  { value: 17, suffix: "+", l: "Years of experience" },
+  { value: 500, suffix: "+", l: "Projects completed" },
+  { value: 150, suffix: "+", l: "Skilled workforce" },
+  { value: 13, suffix: "", l: "States covered" },
 ];
 export const services = [
   {
@@ -462,31 +466,35 @@ export const projectCTA = {
 };
 export const safety = [
   {
-    t: "Personal protective equipment",
-    d: "Helmet, shoes, gloves, goggles and dust masks for every worker.",
-  },
-  { t: "Toolbox talks", d: "Short safety briefing before each shift starts." },
-  {
-    t: "Work permits",
-    d: "No hot work or confined-space entry without a valid permit.",
+    i: HardHat,
+    t: "Protective equipment",
+    d: "Mandatory use of helmets, safety gear and PPE.",
   },
   {
-    t: "Hot-work precautions",
-    d: "Heat, fire and fume controls on furnace jobs.",
+    i: Metronome,
+    t: "Regular Training",
+    d: "Continuous safety training for all sites personnel.",
   },
   {
-    t: "Confined spaces",
-    d: "Ventilation, a standby person and entry checks.",
+    i: ShieldCheck,
+    t: "Safe Work Practice",
+    d: "Strict adherence to industry safety standards.",
   },
   {
-    t: "Trained supervisors",
-    d: "A supervisor on every site, responsible for safe practice.",
+    i: TriangleExclamationPoint,
+    t: "Risk Prevention",
+    d: "Identifying and mitigating risks at every stage.",
   },
   {
-    t: "Incident reporting",
-    d: "Every incident and near miss recorded and reviewed.",
+    i: UserRoundGroup,
+    t: "Safety Supervision",
+    d: "On-site monitoring by experienced supervisors.",
   },
-  { t: "Statutory compliance", d: "PF and ESI provided to all employees." },
+  {
+    i: Siren,
+    t: "Emergency Preparedness",
+    d: "Well defined protocols for all sites.",
+  },
 ];
 export const furnaces = [
   "Induction furnace",

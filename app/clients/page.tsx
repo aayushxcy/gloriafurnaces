@@ -13,8 +13,8 @@ export default function Clients() {
         title="Trusted by Industry Leaders"
         sub="We are proud to partner with leading companies across India in steel, cement, power and other core industries."
       />
-      <section className="sec wrap grid grid-cols-2 md:grid-cols-5">
-        <div className="md:col-span-2 h-80 border-r-[3px] border-flame pr-4 flex flex-col justify-center">
+      <section className="sec wrap grid grid-cols-2 md:grid-cols-5 items-center">
+        <div className="md:col-span-2 border-r-[3px] border-flame pr-10 flex flex-col">
           <p className="text-flame uppercase text-base font-medium mb-3">
             OUR ESTEEMED CLIENTS
           </p>
@@ -28,7 +28,7 @@ export default function Clients() {
             dependable support across their projects.
           </p>
         </div>
-        <div className="md:col-span-3 h-80 grid md:grid-cols-4 grid-rows-3 gap-5 pl-5">
+        <div className="md:col-span-3 h-80 grid md:grid-cols-4 grid-rows-3 gap-5 pl-10">
           <div className="relative bg-white border-[2px] border-gray-100 rounded-lg flex items-center justify-center">
             <Image
               src="/chw-cp.png"
@@ -49,15 +49,6 @@ export default function Clients() {
           </div>
           <div className="relative bg-white border-[2px] border-gray-100 rounded-lg">
             <Image src="/cumi-cp.jpg" alt="" className="object-cover" fill />
-          </div>
-          <div className="relative bg-white border-[2px] border-gray-100 rounded-lg flex items-center justify-center">
-            <Image
-              src="/encon-cp.jpg"
-              alt=""
-              className="w-14"
-              width={100}
-              height={100}
-            />
           </div>
           <div className="relative bg-white border-[2px] border-gray-100 rounded-lg flex items-center justify-center">
             <Image
@@ -128,6 +119,9 @@ export default function Clients() {
               fill
               className="object-contain"
             />
+          </div>
+          <div className="relative bg-white text-sm font-medium border-[2px] border-gray-100 rounded-lg flex items-center justify-center">
+            <p>And many more...</p>
           </div>
         </div>
       </section>

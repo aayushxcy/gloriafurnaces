@@ -58,13 +58,13 @@ export function Cta({
         </div>
         <div className="space-x-5">
           <Link
-            href="/contact"
+            href="/contact/quote"
             className="bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-dark rounded-lg"
           >
             Request a Quote
           </Link>
           <Link
-            href="/contact"
+            href="/contact/enquiry"
             className="bg-white px-6 py-3 font-semibold text-navy hover:bg-zinc-200 rounded-lg"
           >
             Talk to Our Team

@@ -7,20 +7,20 @@ import { nav, site } from "@/lib/data";
 export default function Header() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="top-0 z-40 bg-white shadow-sm">
+    <header className="top-0 z-40 bg-[#F8F7F7] shadow-sm">
       <div className="hidden bg-[#071A3A] text-sm text-white sm:block">
         <div className="wrap flex justify-between py-2">
           <span>Raipur, Chhattisgarh | Serving Pan-India</span>
           <span>
-            <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a> |{" "}
-            <a href={`mailto:${site.email}`}>{site.email}</a>
+            <a href={`tel:${site.phone.replace(/\s/g, "")}`}>+91 97705 65248</a>{" "}
+            | <a href={`mailto:${site.email}`}>gloriafurnaces@gmail.com</a>
           </span>
         </div>
       </div>
-      <div className="wrap flex items-center justify-between py-3">
+      <div className="wrap flex items-center justify-between py-3 bg-[#F8F7F7]">
         <Link href="/" className="flex items-center gap-3">
           <Image
-            src="/logo.png"
+            src="/logo.svg"
             alt="Gloria Furnaces logo"
             width={52}
             height={52}
@@ -31,7 +31,7 @@ export default function Header() {
           </span>
         </Link>
         <nav className="hidden items-center gap-6 lg:flex">
-          {nav.slice(0, -1).map((n) => (
+          {nav.map((n) => (
             <Link
               key={n.href}
               href={n.href}
@@ -40,7 +40,10 @@ export default function Header() {
               {n.label}
             </Link>
           ))}
-          <Link href="/contact" className="btn !py-2.5 text-base rounded-lg">
+          <Link
+            href="/contact/quote"
+            className="btn !py-2.5 text-base rounded-lg"
+          >
             Request a Quote
           </Link>
         </nav>

@@ -28,7 +28,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${head.variable} ${body.variable}`}>
-      <body>
+      <body className="bg-[#F8F7F7]">
         <Header />
         <main>{children}</main>
         <Footer />

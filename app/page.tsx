@@ -7,19 +7,30 @@ import { ArrowUpRight, Check } from "lucide-react";
 import WhyGloria from "@/components/WhyGloria";
 import ClientLogoMarquee from "@/components/Marquee";
 import { ProjectsCarousel } from "@/components/ProjectCarousel";
+import CountUp from "@/components/CountUp";
 
 export default function Home() {
   return (
     <>
       <section className="h-screen relative bg-[#071A3A] text-white">
         <div className="absolute inset-0 z-0 opacity-20">
-          <Image
+          {/* <Image
             src={heroImg}
             alt=""
             fill
             priority
             className="object-cover object-center"
-          />
+          /> */}
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+            className="absolute inset-0 h-full w-full object-cover object-center"
+          >
+            <source src="/hero-bg.mp4" type="video/mp4" />
+          </video>
         </div>
         <div className="wrap grid items-center gap-10 py-20 md:grid-cols-6">
           <div className="md:col-span-4 z-20 md:space-y-7">
@@ -50,7 +61,9 @@ export default function Home() {
               key={s.l}
               className="relative space-y-2 border-t-4 border-flame px-5 py-6 bg-white after:absolute after:right-0 after:top-0 after:bottom-0 after:w-px after:bg-zinc-300"
             >
-              <p className="font-head text-6xl font-bold text-navy">{s.v}</p>
+              <p className="font-head text-6xl font-bold text-navy">
+                <CountUp value={s.value} suffix={s.suffix} />
+              </p>
               <p className="text-[#52608B] text-sm uppercase font-bold tracking-widest">
                 {s.l}
               </p>
@@ -112,9 +125,9 @@ export default function Home() {
         </div>
       </section>
       <Cta
-        label="Planning a relining or shutdown? Tell us your
+        label="Planning a relining or shutdown?"
+        subhead="Tell us your
           requirement."
-        subhead=""
       />
     </>
   );
