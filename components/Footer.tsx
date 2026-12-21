@@ -42,12 +42,13 @@ export default function Footer() {
               >
                 <Image src={linkedin} alt="" className="w-5 h-5" />
               </Link>
-              <Link
-                href=""
+              <a
+                type="mail"
+                href="mailto:gloriafurnaces@gmail.com"
                 className="rounded-full border border-zinc-600 hover:bg-zinc-500 transition-all ease-in-out w-8 h-8 flex items-center justify-center"
               >
                 <Mail className="size-5 text-white" />
-              </Link>
+              </a>
             </div>
           </div>
         </div>
@@ -96,8 +97,8 @@ export default function Footer() {
       </div>
       {/* below line */}
       <div className="relative z-10 flex items-center justify-between border-t border-zinc-700 py-2 px-48 text-sm text-slate-300">
-        <div className="z-20 flex items-center">
-          <CircleLetterC className="size-4" />
+        <div className="z-20 flex items-center gap-1">
+          <CircleLetterC className="size-3" />
           <p className="z-20">2025 Gloria Furnaces. All rights reserved.</p>
         </div>
         <div className="flex items-center gap-1">

@@ -10,6 +10,7 @@ import {
 import { benefits } from "@/lib/data";
 import Image from "next/image";
 import cardBg from "@/public/card-bg.png";
+import Link from "next/link";
 
 export default function WhyGloria() {
   return (
@@ -85,13 +86,13 @@ export default function WhyGloria() {
                     </span>
                   )}
                   {benefit.button && (
-                    <a
-                      href="#contact"
+                    <Link
+                      href="/contact/quote"
                       className="relative z-10 mt-10 inline-flex w-fit items-center gap-3 rounded-lg bg-white px-5 py-3.5 text-sm font-bold text-[#102F5C] transition-all duration-300 hover:bg-[#102F5C] hover:text-white"
                     >
                       Request a Quote
                       <MoveRight size={18} />
-                    </a>
+                    </Link>
                   )}
                 </article>
               );

@@ -3,9 +3,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { nav, site } from "@/lib/data";
+import { usePathname } from "next/navigation";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
+  const pathName = usePathname();
+  const isActive = (path: string) => pathName === path;
+
   return (
     <header className="top-0 z-40 bg-[#F8F7F7] shadow-sm">
       <div className="hidden bg-[#071A3A] text-sm text-white sm:block">
@@ -35,7 +39,7 @@ export default function Header() {
             <Link
               key={n.href}
               href={n.href}
-              className="font-semibold text-ink hover:text-flame text-base"
+              className={`font-semibold hover:text-flame text-base ${isActive(n.href) ? "text-flame" : "text-ink"}`}
             >
               {n.label}
             </Link>

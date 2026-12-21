@@ -46,7 +46,7 @@ export default function Home() {
               skilled crews at your plant.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Link href="/contact" className="btn rounded-lg">
+              <Link href="/contact/quote" className="btn rounded-lg">
                 Request a Quote
               </Link>
               <Link href="/services" className="btn-o rounded-lg">

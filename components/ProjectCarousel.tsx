@@ -83,9 +83,7 @@ export function ProjectsCarousel() {
                       </p>
                     </div>
                     <Link
-                      href={
-                        projectCTA.slug ? `/projects/${projectCTA.slug}` : "#"
-                      }
+                      href="/contact/enquiry"
                       className="inline-flex items-center gap-3 rounded-lg bg-white px-6 py-3.5 text-sm font-semibold text-slate-950 shadow-lg transition-all duration-300 hover:bg-orange-200 sm:px-8 sm:py-4 sm:text-base"
                     >
                       Contact Us
