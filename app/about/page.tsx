@@ -168,7 +168,10 @@ export default function About() {
           </div>
         </div>
       </section>
-      <Cta label="Let's Build Your Next Furnace Project Together" />
+      <Cta
+        subhead="Get in touch with our team for consultation and a detailed proposal."
+        label="Discuss your next project"
+      />
     </>
   );
 }
