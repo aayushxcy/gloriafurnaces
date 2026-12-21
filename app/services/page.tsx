@@ -114,11 +114,11 @@ export default function Services() {
                   <h1 className="text-lg text-white">{service.title}</h1>
                   <p className="max-w-[85%]">{service.subHead}</p>
                 </div>
-                <Link href="" className="">
+                {/* <Link href={`${service.href}`} className="">
                   <div className="w-8 h-8 bg-navy group border-[2px] border-white rounded-full flex items-center justify-center">
                     <ArrowUpRight className="size-4.5 z-20 group-hover:rotate-45 transition-all ease-in-out" />
                   </div>
-                </Link>
+                </Link> */}
               </div>
             </div>
           ))}

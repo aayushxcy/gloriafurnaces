@@ -43,17 +43,20 @@ export const services = [
     subHead:
       "End-to-end construction of furnaces with precision and durability.",
     image: "/furnance-construction.png",
+    href: "/services/furnace-construction",
   },
   {
     title: "Furnace Relining",
     subHead:
       "Expert relining services to restore performance and extend fumace life.",
     image: "/furnace-religning.png",
+    href: "/services/furnace-relining",
   },
   {
     title: "Maintenance & Shutdown Support",
     subHead: "Timely maintenance and shutdown support to minimize downtime.",
     image: "/furnance-maintainance.png",
+    href: "/services/maintenance-shutdown",
   },
 ];
 export const why = [
