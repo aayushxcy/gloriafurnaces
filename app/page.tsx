@@ -12,6 +12,7 @@ import CountUp from "@/components/CountUp";
 export default function Home() {
   return (
     <>
+      {/* working */}
       <section className="h-screen relative bg-[#071A3A] text-white">
         <div className="absolute inset-0 z-0 opacity-20">
           {/* <Image
@@ -71,7 +72,8 @@ export default function Home() {
           ))}
         </div>
       </section>
-      <section className="sec wrap mt-28 pb-20">
+      {/* pending --- */}
+      <section className="sec wrap mt-28 pb-20 hidden">
         <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
           01 — Services
         </p>
@@ -106,7 +108,7 @@ export default function Home() {
         </div>
       </section>
       <WhyGloria />
-      <section className="sec wrap">
+      <section className="sec wrap hidden">
         <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
           03 — Clients
         </p>
@@ -115,7 +117,7 @@ export default function Home() {
           <ClientLogoMarquee clients={klients} direction="left" duration={35} />
         </div>
       </section>
-      <section className="sec bg-mist">
+      <section className="sec bg-mist hidden">
         <div className="wrap">
           <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
             04 — Projects
@@ -125,6 +127,7 @@ export default function Home() {
         </div>
       </section>
       <Cta
+        className="hidden"
         label="Planning a relining or shutdown?"
         subhead="Tell us your
           requirement."

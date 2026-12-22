@@ -10,7 +10,7 @@ import heart from "@/public/heart.svg";
 
 export default function Footer() {
   return (
-    <footer className="relative isolate flex flex-col">
+    <footer className="relative isolate flex flex-col hidden">
       <Image
         src={footerImg}
         alt=""

@@ -16,7 +16,7 @@ export default function WhyGloria() {
   return (
     <section
       id="why-gloria"
-      className="relative overflow-hidden bg-[#071A3A] px-5 py-20 sm:px-8 lg:px-25 lg:py-15"
+      className="relative hidden overflow-hidden bg-[#071A3A] px-5 py-20 sm:px-8 lg:px-25 lg:py-15"
     >
       <div className="wrap">
         <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
