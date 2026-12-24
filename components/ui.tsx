@@ -51,23 +51,23 @@ export function Cta({
 }) {
   return (
     <section className={`bg-flame ${className}`}>
-      <div className="wrap flex flex-col items-start justify-between gap-4 py-10 md:flex-row md:items-center">
-        <div>
-          <h2 className="text-4xl md:max-w-md leading-relaxed text-white">
+      <div className="wrap flex flex-col items-start justify-between gap-7 md:gap-4 py-10 md:flex-row md:items-center">
+        <div className="px-6 md:px-0 space-y-1 md:space-y-0">
+          <h2 className="text-3xl md:text-4xl md:max-w-md md:leading-relaxed text-white">
             {label}
           </h2>
-          <p className="text-white">{subhead}</p>
+          <p className="text-white text-base">{subhead}</p>
         </div>
-        <div className="space-x-5">
+        <div className="space-x-3 md:space-x-5 px-6 md:px-0 text-base md:text-lg">
           <Link
             href="/contact/quote"
-            className="bg-navy px-6 py-3 font-semibold text-white hover:bg-navy-dark rounded-lg"
+            className="bg-navy px-4 md:px-6 py-3 font-semibold text-white hover:bg-navy-dark rounded-lg"
           >
             Request a Quote
           </Link>
           <Link
             href="/contact/enquiry"
-            className="bg-white px-6 py-3 font-semibold text-navy hover:bg-zinc-200 rounded-lg"
+            className="bg-white px-4 md:px-6 py-3 font-semibold text-navy hover:bg-zinc-200 rounded-lg"
           >
             Talk to Our Team
           </Link>

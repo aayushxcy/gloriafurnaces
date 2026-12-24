@@ -10,14 +10,14 @@ import heart from "@/public/heart.svg";
 
 export default function Footer() {
   return (
-    <footer className="relative isolate flex flex-col hidden">
+    <footer className="relative isolate flex flex-col">
       <Image
         src={footerImg}
         alt=""
         fill
         className="absolute -z-10 object-cover"
       />
-      <div className="relative z-10 grid grid-cols-3 py-16 text-slate-300 wrap">
+      <div className="relative z-10 grid md:grid-cols-3 px-6 md:px-0 py-10 md:py-16 text-slate-300 wrap">
         <div className="z-10 space-y-3">
           <Link href="/" className="flex items-center gap-2">
             <Image
@@ -25,12 +25,12 @@ export default function Footer() {
               alt=""
               width={100}
               height={100}
-              className="w-20 h-auto"
+              className="w-16 md:w-20 h-auto"
             />
-            <h1 className="text-3xl text-white">Gloria Furnaces</h1>
+            <h1 className="text-2xl md:text-3xl text-white">Gloria Furnaces</h1>
           </Link>
-          <div className="px-3 space-y-5">
-            <p className="text-base font-medium w-[80%]">
+          <div className="md:px-3 space-y-4 md:space-y-5">
+            <p className="text-sm md:text-base font-medium md:w-[80%]">
               Delivering reliable industrial solutions through furnace
               construction, refractory work and maintenance since 2009.
             </p>
@@ -52,10 +52,12 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="col-span-2 grid grid-cols-3 z-10 pt-7">
+        <div className="col-span-2 grid grid-cols-2 md:grid-cols-3 z-10 pt-7">
           <div className="space-y-4">
-            <div className="space-y-1.5">
-              <h1 className="text-white text-xl">Quick Links</h1>
+            <div className="space-y-2.5 md:space-y-1.5">
+              <h1 className="text-white md:text-xl tracking-wide">
+                Quick Links
+              </h1>
               <div className="w-10 h-[2px] bg-orange-600"></div>
             </div>
             <div className="flex flex-col text-base gap-2">
@@ -67,8 +69,10 @@ export default function Footer() {
             </div>
           </div>
           <div className="space-y-4">
-            <div className="space-y-1.5">
-              <h1 className="text-white text-xl">Our Services</h1>
+            <div className="space-y-2.5 md:space-y-1.5">
+              <h1 className="text-white md:text-xl tracking-wide">
+                Our Services
+              </h1>
               <div className="w-10 h-[2px] bg-orange-600"></div>
             </div>
             <div className="flex flex-col gap-2 text-base">
@@ -79,13 +83,19 @@ export default function Footer() {
               <Link href="">Industrial Manpower</Link>
             </div>
           </div>
-          <div className="flex flex-col space-y-4">
-            <div className="space-y-1.5">
-              <h1 className="text-white text-xl">Get In Touch</h1>
+          <div className="flex flex-col space-y-4 col-span-2 md:col-span-1 mt-5 md:mt-0">
+            <div className="space-y-2.5 md:space-y-1.5">
+              <h1 className="text-white md:text-xl tracking-wide">
+                Get In Touch
+              </h1>
               <div className="w-10 h-[2px] bg-orange-600"></div>
             </div>
             <div className="flex flex-col items-start text-base space-y-2">
-              <Link href="">
+              <Link href="" className="sm:hidden">
+                Near Om Gurukul Vidhyalay, Vikas Nagar, Gudhiyari, Raipur -
+                492001
+              </Link>
+              <Link href="" className="sm:block hidden">
                 Near Om Gurukul Vidhyalay, <br /> Vikas Nagar, Gudhiyari, <br />
                 Raipur - 492001
               </Link>
@@ -96,7 +106,7 @@ export default function Footer() {
         </div>
       </div>
       {/* below line */}
-      <div className="relative z-10 flex items-center justify-between border-t border-zinc-700 py-2 px-48 text-sm text-slate-300">
+      <div className="relative z-10 flex flex-col md:flex-row items-center justify-between border-t border-zinc-700 py-2 md:px-48 px-6 text-xs md:text-sm text-slate-300">
         <div className="z-20 flex items-center gap-1">
           <CircleLetterC className="size-3" />
           <p className="z-20">2025 Gloria Furnaces. All rights reserved.</p>

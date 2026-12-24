@@ -37,7 +37,7 @@ export function ProjectsCarousel() {
   }, [api]);
 
   return (
-    <section className="w-full py-16 sm:py-20 lg:py-0">
+    <section className="w-full pt-10 md:py-20 lg:py-0">
       <div className="mx-auto w-full">
         <Carousel
           setApi={setApi}
@@ -53,9 +53,9 @@ export function ProjectsCarousel() {
                 <ProjectCard project={project} />
               </CarouselItem>
             ))}
-            {/* CTA Button */}
+            {/* CTA Card */}
             <CarouselItem key={projectCTA.id} className="basis-full pl-0">
-              <div className="group relative isolate min-h-[620px] overflow-hidden rounded-[28px] bg-[#111827] text-white sm:min-h-[580px] lg:min-h-[520px]">
+              <div className="group relative isolate rounded-3xl min-h-[480px] overflow-hidden md:rounded-[28px] bg-[#111827] text-white sm:min-h-[580px] lg:min-h-[520px]">
                 <Image
                   src={projectCTA.image}
                   alt={projectCTA.slug}
@@ -69,15 +69,15 @@ export function ProjectsCarousel() {
                   <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#101722]/75 via-transparent to-[#101722]/40" />
                 </>
 
-                <div className="relative flex flex-col justify-between items-start gap-2 px-12 py-10 h-full lg:min-h-[520px]">
+                <div className="relative flex min-h-[480px] rounded-3xl flex-col justify-between items-start gap-2 p-6 sm:px-8 sm:py-10 sm:min-h-[580px] lg:min-h-[520px]">
                   <div className="space-y-10 py-8">
                     <div className="space-y-5">
                       <div className="h-[2px] w-16 bg-[#DF5007]" />
                       <h3 className="max-w-[700px] text-2xl font-bold text-white sm:text-3xl lg:text-5xl">
-                        Have a Project <br />{" "}
+                        Have a Project{" "}
                         <span className="text-[#DF5007]">in Mind ?</span>
                       </h3>
-                      <p className="max-w-[590px] text-sm leading-relaxed text-white/75 sm:text-base lg:text-lg">
+                      <p className="max-w-[590px] text-sm md:leading-relaxed text-white/75 sm:text-base lg:text-lg">
                         Let's build something great together. Get in touch with
                         our team for expert consultation.
                       </p>
@@ -116,7 +116,6 @@ export function ProjectsCarousel() {
               >
                 <ArrowLeft className="h-5 w-5" />
               </button>
-
               <button
                 type="button"
                 onClick={() => api?.scrollNext()}

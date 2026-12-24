@@ -14,7 +14,7 @@ interface ProjectCardProps {
 
 export function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <div className="group relative isolate min-h-[620px] overflow-hidden rounded-[28px] bg-[#111827] text-white sm:min-h-[580px] lg:min-h-[520px]">
+    <div className="group relative isolate min-h-[480px] overflow-hidden rounded-3xl bg-[#111827] text-white sm:min-h-[580px] lg:min-h-[520px]">
       <Image
         src={project.image}
         alt={project.title}
@@ -26,7 +26,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <div className="absolute inset-0 -z-10 bg-gradient-to-r from-[#101722] via-[#101722]/95 via-45% to-[#101722]/15" />
         <div className="absolute inset-0 -z-10 bg-gradient-to-t from-[#101722]/90 via-transparent to-[#101722]/10" />
       </>
-      <div className="relative flex flex-col justify-between p-6 sm:p-8 lg:p-10 gap-2">
+      <div className="relative flex flex-col justify-between p-6 sm:p-8 lg:p-10 gap-0">
         <div className="flex items-start justify-between gap-4">
           <div className="inline-flex items-center gap-2 rounded-full border border-emerald-300/20 bg-emerald-500/20 px-2.5 py-2 backdrop-blur-md">
             <CheckCircle2 className="h-4 w-4 text-emerald-400" />
@@ -35,28 +35,28 @@ export function ProjectCard({ project }: ProjectCardProps) {
             </span>
           </div>
         </div>
-        <div className="my-10 max-w-2xl space-y-5 sm:my-8">
-          <div className="flex items-center gap-4">
+        <div className="my-5 max-w-2xl space-y-4 md:space-y-5 sm:my-8">
+          <div className="flex items-center gap-1 md:gap-4">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-white/70 sm:text-sm">
               {project.category}
             </span>
-            <div className="h-px w-16 bg-white/40" />
+            <div className="h-px w-12 md:w-16 bg-white/40" />
           </div>
-          <div className="space-y-10">
+          <div className="space-y-8 md:space-y-10">
             <div className="space-y-2">
-              <h3 className="max-w-[700px] text-2xl font-bold leading-[1.12] tracking-tight text-white sm:text-3xl lg:text-4xl">
+              <h3 className="max-w-[700px] text-2xl font-bold leading-[1.12] md:tracking-tight text-white sm:text-3xl lg:text-4xl">
                 {project.title}
               </h3>
-              <p className="max-w-[590px] text-sm leading-relaxed text-white/75 sm:text-base lg:text-base">
+              <p className="md:max-w-[590px] text-sm leading-snug md:leading-relaxed text-white/75 sm:text-base lg:text-base">
                 {project.description}
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-4 sm:gap-x-8">
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3 sm:gap-x-8">
               <div className="flex items-center gap-3">
                 <Building2 className="h-6 w-6 shrink-0 text-white/90" />
                 <div className="space-y-0.5">
                   <p className="text-xs text-white/60 sm:text-sm">Client</p>
-                  <p className="text-sm font-semibold text-white sm:text-sm capitalize">
+                  <p className="md:text-sm text-xs font-semibold text-white sm:text-sm capitalize">
                     {project.client}
                   </p>
                 </div>
@@ -66,7 +66,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 <MapPin className="h-6 w-6 shrink-0 text-white/90" />
                 <div className="space-y-0.5">
                   <p className="text-xs text-white/60 sm:text-sm">Location</p>
-                  <p className="text-sm font-semibold text-white sm:text-sm">
+                  <p className="md:text-sm text-xs font-semibold text-white sm:text-sm">
                     {project.location}
                   </p>
                 </div>
@@ -76,19 +76,19 @@ export function ProjectCard({ project }: ProjectCardProps) {
                 <CalendarDays className="h-6 w-6 shrink-0 text-white/90" />
                 <div className="space-y-0">
                   <p className="text-xs text-white/60 sm:text-sm">Year</p>
-                  <p className="text-sm font-semibold text-white sm:text-sm">
+                  <p className="md:text-sm text-xs font-semibold text-white sm:text-sm">
                     {project.year}
                   </p>
                 </div>
               </div>
             </div>
-            <div className="flex w-fit items-center gap-4 rounded-2xl border border-white/15 bg-white/[0.08] p-4 backdrop-blur-md sm:py-2.5 sm:px-5">
-              <Settings2 className="h-8 w-8 shrink-0 text-white/90 sm:h-5 sm:w-5" />
-              <div className="space-y-0">
+            <div className="flex w-fit items-center gap-4 rounded-2xl border border-white/15 bg-white/[0.08] px-3 py-2 backdrop-blur-md sm:py-2.5 sm:px-5">
+              <Settings2 className="md:size-7 shrink-0 text-white/90 sm:h-5 sm:w-5" />
+              <div className="space-y-1 md:space-y-0">
                 <p className="text-sm font-semibold text-white sm:text-base">
                   Scope of Work
                 </p>
-                <p className="text-xs leading-relaxed text-white/75 sm:text-base">
+                <p className="text-xs leading-tight md:leading-relaxed text-white/75 sm:text-base">
                   {project.scopeOfWork}
                 </p>
               </div>

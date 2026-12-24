@@ -1,7 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
-import { Client, ClientLogoMarqueeProps } from "@/lib/data";
+import { ClientLogoMarqueeProps } from "@/lib/data";
 
 export default function ClientLogoMarquee({
   clients,
@@ -24,7 +24,7 @@ export default function ClientLogoMarquee({
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-white to-transparent md:w-32" />
 
       <motion.div
-        className="flex w-max gap-20"
+        className="flex items-center w-max gap-5 md:gap-20"
         animate={
           shouldReduceMotion
             ? { x: 0 }
@@ -45,7 +45,7 @@ export default function ClientLogoMarquee({
         {duplicatedClients.map((client, index) => (
           <div
             key={`${client.name}-${index}`}
-            className="flex h-20 w-40 shrink-0 items-center justify-center px-4"
+            className={`flex shrink-0 items-center justify-center px-4 ${client.name === "Unifrax" ? "scale-125" : ""} ${client.name === "JSW" ? "h-12" : "h-20 w-40"} ${client.name === "IFGL" ? "scale-75" : ""} ${client.name === "Encon" ? "scale-75" : ""}`}
           >
             <img
               src={client.logo}

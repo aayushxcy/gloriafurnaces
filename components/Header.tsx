@@ -12,7 +12,7 @@ export default function Header() {
   const isActive = (path: string) => pathName === path;
 
   return (
-    <header className="relative z-40 bg-[#F8F7F7] shadow-sm px-4">
+    <header className="relative z-40 bg-[#F8F7F7] shadow-sm">
       <div className="hidden bg-[#071A3A] text-sm text-white sm:block">
         <div className="wrap flex justify-between py-2">
           <span>Raipur, Chhattisgarh | Serving Pan-India</span>
@@ -22,7 +22,7 @@ export default function Header() {
           </span>
         </div>
       </div>
-      <div className="wrap flex items-center justify-between py-3 bg-[#F8F7F7]">
+      <div className="wrap flex items-center justify-between py-3 px-4 bg-[#F8F7F7]">
         <Link href="/" className="flex items-center gap-1 md:gap-3">
           <Image
             src="/logo.svg"
