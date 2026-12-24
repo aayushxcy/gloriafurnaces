@@ -11,7 +11,7 @@ export function Banner({
   route: string;
 }) {
   return (
-    <section className="border-b-4 border-flame bg-[#000F25]">
+    <section className="border-b-4 border-flame bg-[#000F25] px-6 md:px-0">
       <div className="wrap py-12 space-y-3">
         <p className="text-flame uppercase text-base font-medium">{route}</p>
         <h1 className="text-4xl text-white md:text-5xl md:max-w-lg">{title}</h1>

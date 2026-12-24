@@ -24,10 +24,22 @@ const workforce = [
   "Safety Staff",
 ];
 const trustFactors = [
-  { title: "17+", subHead: "Years of Experience" },
-  { title: "500+", subHead: "Projects Completed" },
-  { title: "150+", subHead: "Skilled Workforce" },
-  { title: "13", subHead: "States Covered" },
+  {
+    title: "17+",
+    subHead: "Years of Experience",
+    disc: "Since 2009, delivering excellence.",
+  },
+  {
+    title: "500+",
+    subHead: "Projects Completed",
+    disc: "Across different industries.",
+  },
+  {
+    title: "150+",
+    subHead: "Skilled Workforce",
+    disc: "Skilled Masson, Helper, Supervisors.",
+  },
+  { title: "13", subHead: "States Covered", disc: "Nationwide presence." },
 ];
 
 export default function About() {
@@ -38,13 +50,18 @@ export default function About() {
         title="Building Reliable Furnace Solutions Since 2009"
         sub={`Gloria Furnaces is a Raipur-based industrial contractor, providing skilled manpower and end-to-end furnace construction, relining and maintenance services across India.`}
       />
-      <section className="sec wrap grid gap-32 md:grid-cols-2 items-center">
+      <section className="sec wrap px-6 md:px-0 grid gap-7 md:gap-32 md:grid-cols-2 items-center">
         <div className="space-y-1">
           <p className="text-flame uppercase text-base font-semibold">
             Our Story
           </p>
           <h2 className="text-3xl">
-            From a small crew to a trusted <br /> name in furnace services.
+            <span className="hidden md:block">
+              From a small crew to a trusted <br /> name in furnace services.
+            </span>
+            <span className="md:hidden">
+              From a small crew to a trusted name in furnace services.
+            </span>
           </h2>
           <div className="space-y-1 pt-3 text-zinc-600">
             <p>
@@ -67,11 +84,11 @@ export default function About() {
         <Placeholder
           src="/ashokmchauhan.png"
           label="Proprietor Ashok M Chauhan"
-          className="max-w-lg h-80 overflow-hidden rounded-lg"
+          className="max-w-lg h-80 overflow-hidden rounded-xl md:rounded-lg"
         />
       </section>
-      <section className="sec bg-navy">
-        <div className="wrap grid md:grid-cols-2 gap-16 text-white">
+      <section className="sec bg-navy px-6 md:px-0">
+        <div className="wrap grid md:grid-cols-2 gap-10 md:gap-16 text-white">
           <div className="space-y-1">
             <p className="text-flame uppercase text-base font-semibold">
               What Defines Us
@@ -85,7 +102,7 @@ export default function About() {
               </p>
             </div>
           </div>
-          <div className="space-y-5 border-l-[2px] border-flame pl-10">
+          <div className="space-y-5 border-l-[2px] border-flame pl-5 md:pl-10">
             {values.map((value) => (
               <div className="flex gap-2">
                 <span>
@@ -110,15 +127,20 @@ export default function About() {
           ))}
         </div> */}
       </section>
-      <section className="sec wrap grid gap-32 md:grid-cols-2 items-center">
+      <section className="sec wrap px-6 md:px-0 grid gap-10 md:gap-32 md:grid-cols-2 items-center">
         <div className="space-y-1">
           <p className="text-flame uppercase text-base font-semibold">
             Our Story
           </p>
           <h2 className="text-3xl">
-            From a small crew to a trusted <br /> name in furnace services.
+            <span className="hidden md:block">
+              From a small crew to a trusted <br /> name in furnace services.
+            </span>
+            <span className="md:hidden">
+              From a small crew to a trusted name in furnace services.
+            </span>
           </h2>
-          <div className="space-y-3 pt-3 text-zinc-600">
+          <div className="space-y-5 md:space-y-3 pt-3 text-zinc-600">
             <p>
               A team of 150+ skilled professionals - including masons, fitters,
               welders, supervisors and safety staff - forms the backbone of
@@ -127,7 +149,7 @@ export default function About() {
             </p>
             <div className="grid md:grid-cols-2 md:grid-rows-2 gap-y-2">
               {workforce.map((man) => (
-                <span className="flex items-center gap-2 text-base ">
+                <span className="flex items-center gap-4 md:gap-2 text-base ">
                   <span className="w-4 h-4 flex items-center justify-center rounded-full bg-flame">
                     <Check className="size-3.5 text-white" />
                   </span>
@@ -140,11 +162,11 @@ export default function About() {
         <Placeholder
           src="/workforce.png"
           label=""
-          className="max-w-lg h-80 overflow-hidden rounded-lg"
+          className="max-w-lg h-80 overflow-hidden rounded-xl md:rounded-lg"
         />
       </section>
-      <section className="sec bg-[#EEF4F9]">
-        <div className="wrap grid gap-20 md:grid-cols-2 items-center">
+      <section className="sec bg-[#EEF4F9] px-6 md:px-0">
+        <div className="wrap grid gap-10 md:gap-20 md:grid-cols-2 items-center">
           <div className="space-y-1">
             <p className="text-flame uppercase text-base font-semibold">
               OUR JOURNEY
@@ -158,17 +180,24 @@ export default function About() {
               </p>
             </div>
           </div>
-          <div className="grid md:grid-cols-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-2 md:gap-0">
             {trustFactors.map((factor) => (
-              <div className="text-center text-base flex flex-col items-center border-l-[2px] border-[#e8660f89] px-10 space-y-2">
+              <div className="md:text-center text-start text-base flex flex-col items-start md:items-center px-3 py-2 md:py-0 md:px-10 border-[1px] border-zinc-300 md:border-l-[2px] md:border-[#e8660f89] space-y-2 rounded-lg">
                 <h1 className="text-4xl">{factor.title}</h1>
-                <p className="font-medium leading-snug">{factor.subHead}</p>
+                <p className="font-semibold md:font-medium w-[70%] md:w-full text-start md:text-center leading-tight md:leading-snug text-lg md:text-base">
+                  {factor.subHead}
+                </p>
+                <div className="w-full h-[1px] bg-zinc-300 block md:hidden"></div>
+                <p className="text-sm inline md:hidden text-zinc-600">
+                  {factor.disc}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
       <Cta
+        className=""
         subhead="Get in touch with our team for consultation and a detailed proposal."
         label="Discuss your next project"
       />
