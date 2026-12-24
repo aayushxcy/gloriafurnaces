@@ -126,6 +126,7 @@ export default function Clients() {
         </div>
       </section>
       <Cta
+        className=""
         label="Let's Build a Stronger Partnership"
         subhead="Partner with Gloria Furnaces for your next project to build a strong partnership together."
       />

@@ -63,6 +63,7 @@ export default function ContactLayout({
         </div>
         <div></div>
         <Cta
+          className=""
           label="Need a quick response?"
           subhead="Call us or fill the form - our team will be happy to assist you."
         />

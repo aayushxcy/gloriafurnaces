@@ -43,6 +43,7 @@ export default function Safety() {
         </div>
       </section>
       <Cta
+        className=""
         label="Partner with Gloria Furnaces"
         subhead="for safe, reliable and quality execution."
       />

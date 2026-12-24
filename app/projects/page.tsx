@@ -58,6 +58,7 @@ export default function Projects() {
         </div>
       </section>
       <Cta
+        className=""
         label="Planning a furnace project?"
         subhead="Get in touch with us for tailored solutions and expert support."
       />
