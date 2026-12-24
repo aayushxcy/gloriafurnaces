@@ -8,11 +8,11 @@ import WhyGloria from "@/components/WhyGloria";
 import ClientLogoMarquee from "@/components/Marquee";
 import { ProjectsCarousel } from "@/components/ProjectCarousel";
 import CountUp from "@/components/CountUp";
+import ServicesCard from "@/components/ServicesCard";
 
 export default function Home() {
   return (
     <>
-      {/* Done */}
       <section className="h-screen relative bg-[#071A3A] text-white">
         <div className="absolute inset-0 z-0 opacity-20">
           <video
@@ -65,7 +65,6 @@ export default function Home() {
           ))}
         </div>
       </section>
-      {/* Done */}
       <section className="sec wrap mt-28 pb-20 px-6 md:px-0">
         <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
           01 — Services
@@ -73,38 +72,9 @@ export default function Home() {
         <h2 className="text-4xl md:text-5xl mb-10">
           Three disciplines, one accountable crew
         </h2>
-        <div className="grid grid-cols-1 grid-rows-3 md:grid-cols-3 md:grid-rows-1 h-[90vh] md:h-60 gap-10 justify-between items-center">
-          {services.map((service) => (
-            <div className="flex h-full items-end px-4 py-3 relative overflow-hidden rounded-lg">
-              <div>
-                <Image
-                  src={service.image}
-                  alt=""
-                  fill
-                  className="object-cover -z-10"
-                />
-              </div>
-              <div className="h-[65%] md:h-32 bottom-0 left-0 z-0 w-full absolute bg-gradient-to-t from-[#071F46] via-[#071F46]/90 to-transparent"></div>
-              <div className="flex items-center text-white text-sm z-20">
-                <div className="space-y-1">
-                  <h1 className="text-xl md:text-lg text-white">
-                    {service.title}
-                  </h1>
-                  <p className="max-w-[85%]">{service.subHead}</p>
-                </div>
-                <Link href="" className="">
-                  <div className="w-8 h-8 bg-navy group border-[2px] border-white rounded-full flex items-center justify-center">
-                    <ArrowUpRight className="size-4.5 z-20 group-hover:rotate-45 transition-all ease-in-out" />
-                  </div>
-                </Link>
-              </div>
-            </div>
-          ))}
-        </div>
+        <ServicesCard />
       </section>
-      {/* Done */}
       <WhyGloria />
-      {/* Done */}
       <section className="sec wrap bg-white">
         <div className="px-6">
           <p className="text-sm mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
@@ -116,7 +86,6 @@ export default function Home() {
           <ClientLogoMarquee clients={klients} direction="left" duration={35} />
         </div>
       </section>
-      {/* Done */}
       <section className="sec bg-mist px-6 md:px-0">
         <div className="wrap">
           <p className="text-sm mb-3 md:mb-4 font-bold text-[#E8650F] uppercase tracking-widest">
@@ -128,7 +97,6 @@ export default function Home() {
           <ProjectsCarousel />
         </div>
       </section>
-      {/* Done */}
       <Cta
         className=""
         label="Planning a relining or shutdown?"

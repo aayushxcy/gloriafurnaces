@@ -5,17 +5,23 @@ import Link from "next/link";
 import {
   ArrowUpRight,
   BrickWall,
+  ChartNoAxesGantt,
   Check,
   ChevronRight,
   CirclePlus,
+  Construction,
   Container,
   Factory,
   Layers,
+  MessageSquare,
+  MessagesSquare,
+  ShieldCheck,
   Zap,
 } from "lucide-react";
 import Image from "next/image";
 import furnanceConstruction from "@/public/furnance-construction.png";
 import { title } from "process";
+import ServicesCard from "@/components/ServicesCard";
 
 export const metadata: Metadata = { title: "Services" };
 const steps = [
@@ -34,18 +40,22 @@ const processes = [
   {
     title: "Consultation",
     subHead: "Understand your project needs.",
+    icon: MessagesSquare,
   },
   {
     title: "Planning",
     subHead: "Plan with technical expertise.",
+    icon: ChartNoAxesGantt,
   },
   {
     title: "Execution",
     subHead: "Deliver with precision and safety.",
+    icon: Construction,
   },
   {
     title: "Handover",
     subHead: "Ensure quality and long-term rellability.",
+    icon: ShieldCheck,
   },
 ];
 const servings = [
@@ -83,7 +93,7 @@ export default function Services() {
         title="Comprehensive Furnace Solutions Across India"
         sub="From construction to maintenance, Gloria Furnaces delivers reliable and efficient furnace services with skilled manpower and a commitment to quality."
       />
-      <section className="sec wrap space-y-8">
+      <section className="sec wrap space-y-8 px-6 md:px-0">
         <div className="space-y-1">
           <p className="text-flame uppercase text-base font-semibold">
             What We Offer
@@ -97,36 +107,13 @@ export default function Services() {
             </p>
           </div>
         </div>
-        <div className="grid md:grid-cols-3 md:grid-rows-1 h-60 gap-10 justify-between items-center">
-          {services.map((service) => (
-            <div className="flex h-full items-end px-4 py-3 relative overflow-hidden rounded-lg">
-              <div>
-                <Image
-                  src={service.image}
-                  alt=""
-                  fill
-                  className="object-cover -z-10"
-                />
-              </div>
-              <div className="h-32 bottom-0 left-0 z-0 w-full absolute bg-gradient-to-t from-[#071F46] via-[#071F46]/80 to-transparent"></div>
-              <div className="flex items-center text-white text-sm z-20">
-                <div className="space-y-1">
-                  <h1 className="text-lg text-white">{service.title}</h1>
-                  <p className="max-w-[85%]">{service.subHead}</p>
-                </div>
-                {/* <Link href={`${service.href}`} className="">
-                  <div className="w-8 h-8 bg-navy group border-[2px] border-white rounded-full flex items-center justify-center">
-                    <ArrowUpRight className="size-4.5 z-20 group-hover:rotate-45 transition-all ease-in-out" />
-                  </div>
-                </Link> */}
-              </div>
-            </div>
-          ))}
+        <div>
+          <ServicesCard />
         </div>
       </section>
-      <section className="sec bg-[#EEF2F8]">
-        <div className="wrap grid md:gap-2 md:grid-cols-3">
-          <div className="space-y-4 col-span-1 border-flame border-r-[2px]">
+      <section className="sec bg-[#EEF2F8] px-6 md:px-0">
+        <div className="wrap grid gap-6 md:gap-2 grid-cols-1 md:grid-cols-3">
+          <div className="space-y-4 col-span-1 md:border-flame md:border-r-[2px]">
             <div className="space-y-1">
               <p className="text-flame uppercase text-base font-semibold">
                 OUR PROCESS
@@ -140,20 +127,42 @@ export default function Services() {
               </div>
             </div>
           </div>
-          <div className="col-span-2 grid grid-cols-4 gap-2 items-center pl-8">
+          <div className="md:col-span-2 grid grid-cols-1 md:grid-cols-4 gap-3 md:gap-2 md:items-center md:pl-8">
             {processes.map((process, index) => (
-              <div className="px-2 flex border-flame" key={index}>
-                <div className="space-y-2">
-                  <div className="w-7 h-7 flex items-center justify-center text-base rounded-full bg-flame text-white">
-                    {index + 1}
+              <div className="md:px-2 flex" key={index}>
+                <div className="md:space-y-2 w-full flex flex-row md:flex-col gap-3 items-stretch md:items-start">
+                  {/* Number Circle + Animated Vertical Line (Mobile Only) */}
+                  <div className="flex flex-col items-center shrink-0">
+                    <div className="w-7 h-7 z-10 flex items-center justify-center text-base font-medium rounded-full bg-flame text-white shadow-sm">
+                      {index + 1}
+                    </div>
+
+                    {/* Connector Line (Only between 1-2, 2-3, 3-4 on Mobile) */}
+                    {index !== processes.length - 1 && (
+                      <div className="relative w-[2px] flex-1 min-h-[24px] -mb-3 bg-flame/20 overflow-hidden md:hidden">
+                        {/* Traveling Light Pulse */}
+                        <div
+                          className="animate-heartbeat-beam absolute left-0 w-full h-1/2 bg-gradient-to-b from-transparent via-flame to-transparent shadow-[0_0_8px_rgba(234,88,12,0.8)]"
+                          style={{
+                            animationDelay: `${index * 0.7}s`,
+                          }}
+                        />
+                      </div>
+                    )}
                   </div>
-                  <div>
-                    <h1 className="text-lg tracking-wide">{process.title}</h1>
-                    <p className="text-base leading-tight">{process.subHead}</p>
+                  <div className="px-4 py-2 space-y-0.5 md:py-0 md:px-0 flex-1 md:flex-none bg-white shadow-lg md:shadow-none md:bg-transparent border-[1px] md:border-none border-zinc-200 rounded-lg md:rounded-none">
+                    <div className="flex items-center gap-2">
+                      <process.icon className="size-4 text-navy-dark block md:hidden" />
+                      <h1 className="text-lg tracking-wide">{process.title}</h1>
+                    </div>
+                    <p className="text-sm md:text-base leading-tight">
+                      {process.subHead}
+                    </p>
                   </div>
                 </div>
-                {index !== 3 && (
-                  <div className="flex items-center">
+                {/* Desktop Arrow */}
+                {index !== processes.length - 1 && (
+                  <div className="md:flex items-center hidden">
                     <ChevronRight className="size-5 text-navy-dark" />
                   </div>
                 )}
@@ -162,7 +171,7 @@ export default function Services() {
           </div>
         </div>
       </section>
-      <section className="sec wrap grid md:gap-32 md:grid-cols-2">
+      <section className="sec wrap grid px-6 md:px-0 gap-10 md:gap-32 md:grid-cols-2">
         <div className="space-y-4">
           <div className="space-y-1">
             <p className="text-flame uppercase text-base font-semibold">
@@ -189,7 +198,7 @@ export default function Services() {
             ))}
           </div>
         </div>
-        <div className="">
+        <div>
           <Placeholder
             src="/whychooseus.png"
             className="max-w-lg h-80 overflow-hidden rounded-lg"
@@ -198,6 +207,7 @@ export default function Services() {
         </div>
       </section>
       <Cta
+        className=""
         label="Need a Reliable Furnace Solution?"
         subhead="Get in touch with our team for your next project."
       />
