@@ -1,4 +1,5 @@
 "use client";
+import ContactNavigation from "@/components/ContactNavigation";
 import { MailQuestionMark, NotepadText, Send } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -38,24 +39,11 @@ export default function page() {
   const labelClass = "mb-2 block text-sm font-medium text-neutral-800";
   const selectClass = `${inputClass} cursor-pointer`;
   return (
-    <div className="px-5 py-4 rounded-lg shadow-xl bg-white space-y-3">
-      <div className="flex gap-10">
-        <Link
-          href="/contact/enquiry"
-          className={`${pathName === "/contact/enquiry" ? "bg-flame text-white" : "bg-[#F8F7F7]"} flex items-center gap-2 text-lg font-semibold px-5 py-2.5 rounded-lg`}
-        >
-          <MailQuestionMark className="size-6" /> General Enquiry
-        </Link>
-        <Link
-          href="/contact/quote"
-          className={`${pathName === "/contact/quote" ? "bg-flame text-white" : "bg-[#F8F7F7]"} flex items-center gap-2 text-lg font-semibold px-5 py-2.5 rounded-lg`}
-        >
-          <NotepadText className="size-6" /> Request a Quote
-        </Link>
-      </div>
+    <div className="px-4 md:px-5 py-4 rounded-lg md:shadow-xl bg-white border-[1px] border-zinc-200 space-y-3">
+      <ContactNavigation />
       <div>
         <h1 className="text-2xl">Request a Quote for Your Project</h1>
-        <p className="text-base text-gray-600 w-[80%] leading-snug mt-1">
+        <p className="text-base text-gray-600 md:w-[80%] leading-snug mt-1">
           Tell us about your furnace construction, relining or maintenance
           requirement. We'll get back to you with a detailed response.
         </p>
@@ -316,7 +304,7 @@ export default function page() {
             <button
               type="submit"
               disabled={isSubmitting}
-              className="group flex items-center justify-center gap-3 rounded-lg bg-navy-dark px-5 py-3 font-medium text-white transition hover:bg-navy disabled:cursor-not-allowed disabled:opacity-60"
+              className="group text-base flex items-center justify-center gap-3 rounded-lg bg-navy-dark px-5 py-3 font-medium text-white transition hover:bg-navy disabled:cursor-not-allowed disabled:opacity-60"
             >
               <Send className="size-5 transition-transform group-hover:translate-x-1" />
 

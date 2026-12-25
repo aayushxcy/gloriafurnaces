@@ -16,7 +16,7 @@ export default function ContactLayout({
           sub="We are proud to partner with leading companies across India in steel, cement, power and other core industries."
         />
         <div className="grid md:grid-cols-3 wrap gap-10 py-10">
-          <div className="relative min-h-[80vh] space-y-5 rounded-xl overflow-hidden px-7 py-5">
+          <div className="hidden md:block relative min-h-[80vh] space-y-5 rounded-xl overflow-hidden px-7 py-5">
             <div className="absolute z-10 inset-0 bg-gradient-to-b from-[#061B38] via-[#061B38]/90 via-50% to-transparent to-90%" />
             <Image
               src="/contact-card-bg.png"
@@ -59,9 +59,8 @@ export default function ContactLayout({
               </span>
             </div>
           </div>
-          <div className="col-span-2">{children}</div>
+          <div className="col-span-2 px-6 md:px-0">{children}</div>
         </div>
-        <div></div>
         <Cta
           className=""
           label="Need a quick response?"
