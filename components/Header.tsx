@@ -1,8 +1,8 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { useState } from "react";
-import { nav, site } from "@/lib/data";
+import { useState, useEffect } from "react";
+import { nav } from "@/lib/data";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
@@ -11,18 +11,31 @@ export default function Header() {
   const pathName = usePathname();
   const isActive = (path: string) => pathName === path;
 
+  useEffect(() => {
+    if (open) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   return (
     <header className="relative z-40 bg-[#F8F7F7] shadow-sm">
-      <div className="hidden bg-[#071A3A] text-sm text-white sm:block">
-        <div className="wrap flex justify-between py-2">
-          <span>Raipur, Chhattisgarh | Serving Pan-India</span>
-          <span>
-            <a href={`tel:${site.phone.replace(/\s/g, "")}`}>+91 97705 65248</a>{" "}
-            | <a href={`mailto:${site.email}`}>gloriafurnaces@gmail.com</a>
-          </span>
-        </div>
-      </div>
-      <div className="wrap flex items-center justify-between py-3 px-4 bg-[#F8F7F7]">
+      {open && (
+        <div className="w-full fixed h-screen z-0 bg-white/10 backdrop-blur-[1px]"></div>
+      )}
+      {open && (
+        <div
+          className="fixed inset-0 z-0 bg-[#071a3a6d]"
+          onClick={() => setOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+      <div className="wrap z-20 relative flex items-center justify-between py-3 px-4 bg-[#F8F7F7]">
         <Link href="/" className="flex items-center gap-1 md:gap-3">
           <Image
             src="/logo.svg"
