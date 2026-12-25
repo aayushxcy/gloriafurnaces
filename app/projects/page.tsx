@@ -14,7 +14,7 @@ export default function Projects() {
       />
       <ShowProjects />
       <section className="bg-[#0A2342]">
-        <div className="relative wrap isolate w-full overflow-hidden py-12">
+        <div className="hidden md:block relative wrap isolate w-full overflow-hidden py-12">
           {/* Industrial image */}
           <div
             className="absolute inset-y-0 right-0 w-[45%] bg-cover bg-center"

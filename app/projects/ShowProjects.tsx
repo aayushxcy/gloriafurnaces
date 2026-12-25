@@ -41,18 +41,22 @@ export default function ShowProjects() {
 
   return (
     <section className="sec wrap space-y-8">
-      <div className="flex gap-5 items-center">
+      <div className="flex items-center gap-3 md:gap-5 w-full overflow-x-auto px-6 md:px-0 whitespace-nowrap scrollbar-hide">
         {options.map((option, i) => (
           <button
             key={i}
             onClick={() => setProjectType(option)}
-            className={`px-5 py-1.5 border-[2px] rounded-full text-base hover:bg-flame hover:text-white hover:border-flame transition-all ease-in-out ${projectType === option ? "bg-flame border-flame text-white" : "border-gray-400"}`}
+            className={`shrink-0 px-4 md:px-5 py-1.5 border-2 rounded-full text-base transition-all ease-in-out hover:bg-flame hover:text-white hover:border-flame ${
+              projectType === option
+                ? "bg-flame border-flame text-white"
+                : "border-gray-400"
+            }`}
           >
             {option}
           </button>
         ))}
       </div>
-      <div className="grid md:grid-cols-3 md:grid-rows-3 gap-y-5">
+      <div className="grid md:grid-cols-3 md:grid-rows-3 gap-y-5 px-6 md:px-0">
         {projectsToShow.map((project) => (
           <div className="md:max-w-80 shadow-lg rounded-lg overflow-hidden">
             <div className="h-36 w-full relative">
